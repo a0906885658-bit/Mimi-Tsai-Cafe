@@ -1,0 +1,363 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>線上訂位與店貓值班表 — Mimi Tsai Cafe</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f1c84c253e63d34d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pill-gold': '#E1D494',
+        'on-pill-gold': '#201C03',
+        'light-primary': '#6E5E0C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FCE588',
+        'light-on-primary-container': '#534600',
+        'light-secondary': '#6B5F00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F7E473',
+        'light-on-secondary-container': '#514700',
+        'light-tertiary': '#036874',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A5F2FF',
+        'light-on-tertiary-container': '#004F58',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCE588',
+        'light-on-background': '#201C03',
+        'light-surface': '#FFF9EA',
+        'light-surface-dim': '#E3DBB2',
+        'light-surface-bright': '#FFF9EA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FDF4CA',
+        'light-surface-container': '#F7EEC4',
+        'light-surface-container-high': '#F2E9BF',
+        'light-surface-container-highest': '#ECE3BA',
+        'light-on-surface': '#201C03',
+        'light-surface-variant': '#EAE2CE',
+        'light-on-surface-variant': '#4B4738',
+        'light-outline': '#7C7766',
+        'light-outline-variant': '#CDC6B3',
+        'light-inverse-surface': '#353114',
+        'light-inverse-on-surface': '#FAF1C7',
+        'light-inverse-primary': '#DCC66D',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#3A3000',
+        'dark-primary-container': '#F9E285',
+        'dark-on-primary-container': '#746413',
+        'dark-secondary': '#DAC75A',
+        'dark-on-secondary': '#383000',
+        'dark-secondary-container': '#7F7000',
+        'dark-on-secondary-container': '#FFF5C9',
+        'dark-tertiary': '#FFFFFF',
+        'dark-on-tertiary': '#00363D',
+        'dark-tertiary-container': '#A2EFFC',
+        'dark-on-tertiary-container': '#136F7A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#171400',
+        'dark-on-background': '#ECE3BA',
+        'dark-surface': '#171400',
+        'dark-surface-dim': '#171400',
+        'dark-surface-bright': '#3E3A1C',
+        'dark-surface-container-lowest': '#110E00',
+        'dark-surface-container-low': '#201C03',
+        'dark-surface-container': '#242006',
+        'dark-surface-container-high': '#2E2A0E',
+        'dark-surface-container-highest': '#3A3518',
+        'dark-on-surface': '#ECE3BA',
+        'dark-surface-variant': '#4B4738',
+        'dark-on-surface-variant': '#CDC6B3',
+        'dark-outline': '#97907F',
+        'dark-outline-variant': '#4B4738',
+        'dark-inverse-surface': '#ECE3BA',
+        'dark-inverse-on-surface': '#353114',
+        'dark-inverse-primary': '#6E5E0C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Pangolin"', 'sans-serif'],
+        'headline': ['"Fredoka"', 'sans-serif'],
+        'title': ['"Fredoka"', 'sans-serif'],
+        'body': ['"Fredoka"', 'sans-serif'],
+        'label': ['"Fredoka"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Pangolin&amp;family=Fredoka:wght@400;500;600&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-24">
+
+    <!-- Contextual Header -->
+    <header class="px-gutter-lg pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant">
+      <a href="../cat-cafe-app-home/HomeIntro.html" aria-label="返回首頁" class="inline-flex items-center gap-gutter-xs text-light-on-surface hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        <span class="font-headline text-title-md" data-design-text-token="title-md">線上訂位</span>
+      </a>
+      <span class="px-gutter-md py-gutter-xs rounded-full bg-pill-gold text-on-pill-gold border border-light-outline font-body text-label-md" data-design-text-token="label-md">90 分鐘體驗</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-gutter-lg py-gutter-md flex flex-col gap-gutter-md flex-1">
+
+      <!-- Card 1: All 6 Cats & Duty Dates -->
+      <section aria-labelledby="duty-title" class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h1 id="duty-title" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">店貓值班表（全 6 位主子）</h1>
+          <span id="duty-count" class="font-body text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">12/09 值班 4 位</span>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-xs">
+          <div data-cat="mimi" class="cat-card rounded-md bg-light-surface border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-xs">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAHLHQieiabcX-IuHPJTV_FgDBgGHHIDyI_Ic619T251v-sWlURsuN_1ENkQPskIioeBhbP_sfgNNArtKkQ5dSNLYxtf-Sj29R8HY4K_Ws1TgMh2P_iu6xwIzzWpu7qQkmEhgLvJvE8lJTiUll3iPnpknR3DbXcYbiQaUGFYRio0HxWJJpe8SZlrX9vyLodsGsGMCAc4JvCTj6mVBGt7GzvUzr8HOIuok-fgfwtkZMt6B9vvvBh4Bm1" alt="咪咪" class="cat-avatar w-11 h-11 rounded-full object-cover border-2 border-pill-gold shrink-0" data-stitch-original-src="9067526262b577d4===../../images/hero_cat_mimi.jpg">
+            <div class="flex flex-col min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">咪咪</span>
+                <span class="cat-status px-gutter-xs rounded-full bg-pill-gold text-on-pill-gold font-body text-label-md">值班</span>
+              </div>
+              <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">每日值班</span>
+            </div>
+          </div>
+
+          <div data-cat="orange" class="cat-card rounded-md bg-light-surface border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-xs">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCVlLG7J7SuuLeKU6RZ8UoSLUH_S05OTzo33ZQ66-eLOfb8X1rYIe2cAKDL9hMObDwCDYVzu0GWJiLFDI3LSL3cj_HKdn2oBf0-U7kcfTh-Sc5DqilZj4rRT4UOfbny6sL-7eopmubVhHJQ5eS_dB0hJiIg1xBMKB2TqZijTyzTP2mNDOBrOmWCR0jJgEhdwNF4q1m9rnWlBx-98T1_b99TG0oPJgOvNlddR3TbAGaLVOdKSA" alt="橘子" class="cat-avatar w-11 h-11 rounded-full object-cover border-2 border-pill-gold shrink-0" data-stitch-original-src="68ecf4d8b2a59f65===../../images/cat_orange.jpg">
+            <div class="flex flex-col min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">橘子</span>
+                <span class="cat-status px-gutter-xs rounded-full bg-pill-gold text-on-pill-gold font-body text-label-md">值班</span>
+              </div>
+              <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">二四六日</span>
+            </div>
+          </div>
+
+          <div data-cat="tuxedo" class="cat-card rounded-md bg-light-surface border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-xs">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAsQoDyPzU-4b_gwUNudbPAoUsfWxRc3h9vpkgeMfTz4ExRQycB64yOXhFY5Wrrzzn1XsKuqgfapfpsLQ5R2kKjYRUFVMxUnLetGK3zHnOyK9Dphp7Sj8CGy80m2Veb6yrBsG7C-j__tQu9Fnqm19KsSeWGnjj8EBpLOmD6J8upa96mWMQZOqWIl4lb5986EfO5xDKPguT75BsPLJtqVYguSQmGiFHetyHi2-JwZr0KbAM3w3Q" alt="歐蕾" class="cat-avatar w-11 h-11 rounded-full object-cover border-2 border-pill-gold shrink-0" data-stitch-original-src="b95638b86afff574===../../images/cat_tuxedo.jpg">
+            <div class="flex flex-col min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">歐蕾</span>
+                <span class="cat-status px-gutter-xs rounded-full bg-pill-gold text-on-pill-gold font-body text-label-md">值班</span>
+              </div>
+              <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">一三五六</span>
+            </div>
+          </div>
+
+          <div data-cat="calico" class="cat-card rounded-md bg-light-surface border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-xs">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrASvDdmHUJMExUZCdczXkSkyl1ITIDeUl72wW9mcqsRIlsqQWdWJweg1Ohf4bEb5z2GDhTmTZ2ULEyd7CXY_TkZmq61zl5yfwKhys0E184daEvp9IjPl0bI66gQotCaeRHMYopyZTx07qtqcVGTvD4E81KcvGXXrvLiNbBw6IimYsI2obAcfXPQ6WrE_bidbvo62JedfPOmB0UrCeJ4P0uM24VLoCYBztbuKgCQZ01w_XajWAo" alt="花花" class="cat-avatar w-11 h-11 rounded-full object-cover border-2 border-pill-gold shrink-0" data-stitch-original-src="f676fe6daf7af056===../../images/cat_calico.jpg">
+            <div class="flex flex-col min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">花花</span>
+                <span class="cat-status px-gutter-xs rounded-full bg-pill-gold text-on-pill-gold font-body text-label-md">值班</span>
+              </div>
+              <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">二三五日</span>
+            </div>
+          </div>
+
+          <div data-cat="black" class="cat-card rounded-md bg-light-surface border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-xs">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCDYKxJBqCI-GRol6CjZAtzEFcArNeqRTiC-0hHTxxhnwaNI6SqipFBhT0-3JenfcBiIkoFGA8ivE3Omxm9bd9pbL_Kt6MIoOtue9gUTZ4KNhTcA4ebV6-qIjX1_eROi6k7she8OQ3jBWfQH9tTIq2yIx_my-9zulnVH8n-_g5Q3Kd9pmTAOBYVF8OgXaLC2MPVknEgBmtyZZ0-3_oZer_5CvRInF46QUrthSKzzHvA2Zy6Q" alt="墨墨" class="cat-avatar w-11 h-11 rounded-full object-cover border-2 border-light-outline-variant shrink-0" data-stitch-original-src="02b6956fdfe6efcc===../../images/cat_black.jpg">
+            <div class="flex flex-col min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">墨墨</span>
+                <span class="cat-status px-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant font-body text-label-md">休假</span>
+              </div>
+              <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">一四六日</span>
+            </div>
+          </div>
+
+          <div data-cat="ragdoll" class="cat-card rounded-md bg-light-surface border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-xs">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCUae9bBI0mP2nvk2ZauaNijc3vIvFg4nONEsnhGLJU4wdb_xREzl6B5G2WOH5Ql6u9ROt4OmiFdis0S6bGBNAgcvl1BGMid_lE5laFd0HScsW1gg4RzyVdPfY4olTWqE6fSRxsBpIVyufWffZkInv2Nms99P3b9XQAsLkyIh8HBWfaV6_6RvhBpqUm1vjD0sChygzpIVnDLoZJUOSOzVQen5Dmt0T9E3p4lCVRm__7H2pOsPKq" alt="雪球" class="cat-avatar w-11 h-11 rounded-full object-cover border-2 border-light-outline-variant shrink-0" data-stitch-original-src="173d2078f173a6b7===../../images/cat_ragdoll.jpg">
+            <div class="flex flex-col min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">雪球</span>
+                <span class="cat-status px-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant font-body text-label-md">休假</span>
+              </div>
+              <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">三五六日</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Card 2: Date & Time Slot -->
+      <section aria-labelledby="time-title" class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+        <h2 id="time-title" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">選擇日期與時段</h2>
+        <div class="grid grid-cols-3 gap-gutter-xs">
+          <button type="button" data-group="date" data-date="12/09" aria-pressed="true" class="pick-btn py-gutter-xs rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface font-body text-label-md tabular-nums">今天 12/09</button>
+          <button type="button" data-group="date" data-date="12/10" aria-pressed="false" class="pick-btn py-gutter-xs rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant font-body text-label-md tabular-nums">明天 12/10</button>
+          <button type="button" data-group="date" data-date="12/11" aria-pressed="false" class="pick-btn py-gutter-xs rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant font-body text-label-md tabular-nums">週五 12/11</button>
+        </div>
+        <div class="grid grid-cols-4 gap-gutter-xs pt-gutter-xs">
+          <button type="button" data-group="slot" aria-pressed="false" class="pick-btn py-gutter-xs rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant font-mono text-label-md tabular-nums">11:30</button>
+          <button type="button" data-group="slot" aria-pressed="true" class="pick-btn py-gutter-xs rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface font-mono text-label-md tabular-nums">14:00</button>
+          <button type="button" data-group="slot" aria-pressed="false" class="pick-btn py-gutter-xs rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant font-mono text-label-md tabular-nums">16:30</button>
+          <button type="button" data-group="slot" aria-pressed="false" class="pick-btn py-gutter-xs rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant font-mono text-label-md tabular-nums">18:30</button>
+        </div>
+      </section>
+
+      <!-- Card 3: Guests & Zone -->
+      <section aria-labelledby="zone-title" class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 id="zone-title" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">人數與座位區</h2>
+          <div class="flex items-center gap-gutter-xs">
+            <button id="guest-dec" type="button" aria-label="減少人數" class="w-7 h-7 rounded-full bg-light-surface border border-light-outline font-mono">-</button>
+            <span id="guest-val" class="w-10 text-center font-body text-body-md tabular-nums" data-design-text-token="body-md">2 位</span>
+            <button id="guest-inc" type="button" aria-label="增加人數" class="w-7 h-7 rounded-full bg-pill-gold border border-light-on-surface font-mono">+</button>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-gutter-xs">
+          <button type="button" data-group="zone" aria-pressed="true" class="pick-btn py-gutter-xs rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface font-body text-label-md">窗邊貓窩區</button>
+          <button type="button" data-group="zone" aria-pressed="false" class="pick-btn py-gutter-xs rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant font-body text-label-md">陽光沙發區</button>
+          <button type="button" data-group="zone" aria-pressed="false" class="pick-btn py-gutter-xs rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant font-body text-label-md">木質吧檯區</button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom CTA -->
+    <div class="fixed bottom-0 left-0 right-0 z-30 bg-light-surface border-t border-light-outline-variant p-gutter-md">
+      <div class="max-w-md mx-auto">
+        <a href="../cat-cafe-app-menu/OrderingMenu.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm py-gutter-sm px-gutter-lg rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface font-body text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">event_available</span>
+          <span data-design-text-token="label-lg">確認訂位並前往點餐</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div id="book-toast" role="status" aria-live="polite" class="hidden fixed top-gutter-lg left-1/2 -translate-x-1/2 z-50 px-gutter-md py-gutter-xs rounded-full bg-light-inverse-surface text-light-inverse-on-surface font-body text-body-md">
+    <span id="book-toast-text" data-design-text-token="body-md"></span>
+  </div>
+
+  <script>
+    (function () {
+      var rosterByDate = {
+        '12/09': ['mimi', 'orange', 'tuxedo', 'calico'],
+        '12/10': ['mimi', 'orange', 'black', 'ragdoll'],
+        '12/11': ['mimi', 'tuxedo', 'calico', 'ragdoll']
+      };
+
+      function updateRoster(dateKey) {
+        var onDuty = rosterByDate[dateKey] || rosterByDate['12/09'];
+        document.getElementById('duty-count').textContent = dateKey + ' 值班 ' + onDuty.length + ' 位';
+        document.querySelectorAll('.cat-card').forEach(function (card) {
+          var isDuty = onDuty.indexOf(card.getAttribute('data-cat')) !== -1;
+          var avatar = card.querySelector('.cat-avatar');
+          var badge = card.querySelector('.cat-status');
+          avatar.classList.toggle('border-pill-gold', isDuty);
+          avatar.classList.toggle('border-light-outline-variant', !isDuty);
+          badge.textContent = isDuty ? '值班' : '休假';
+          badge.classList.toggle('bg-pill-gold', isDuty);
+          badge.classList.toggle('text-on-pill-gold', isDuty);
+          badge.classList.toggle('bg-light-surface-container-low', !isDuty);
+          badge.classList.toggle('text-light-on-surface-variant', !isDuty);
+        });
+      }
+
+      var guests = 2;
+      var guestVal = document.getElementById('guest-val');
+      document.getElementById('guest-inc').addEventListener('click', function () {
+        if (guests < 6) { guests += 1; guestVal.textContent = guests + ' 位'; }
+      });
+      document.getElementById('guest-dec').addEventListener('click', function () {
+        if (guests > 1) { guests -= 1; guestVal.textContent = guests + ' 位'; }
+      });
+
+      document.querySelectorAll('.pick-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var group = btn.getAttribute('data-group');
+          document.querySelectorAll('.pick-btn[data-group="' + group + '"]').forEach(function (b) {
+            var active = b === btn;
+            b.setAttribute('aria-pressed', String(active));
+            b.classList.toggle('bg-pill-gold', active);
+            b.classList.toggle('text-on-pill-gold', active);
+            b.classList.toggle('border-light-on-surface', active);
+            b.classList.toggle('bg-light-surface', !active);
+            b.classList.toggle('border-light-outline-variant', !active);
+          });
+          if (group === 'date') {
+            updateRoster(btn.getAttribute('data-date'));
+          }
+        });
+      });
+
+      var toast = document.getElementById('book-toast');
+      var toastTimer;
+      document.getElementById('book-submit-btn').addEventListener('click', function () {
+        document.getElementById('book-toast-text').textContent = '訂位成功！已為您保留 ' + guests + ' 位座位';
+        toast.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toast.classList.add('hidden'); }, 2200);
+      });
+    })();
+  </script>
+
+
+</body></html>

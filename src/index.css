@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pill-gold: #E1D494;
+  --color-on-pill-gold: #201C03;
+  --color-light-primary: #6E5E0C;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #FCE588;
+  --color-light-on-primary-container: #534600;
+  --color-light-secondary: #6B5F00;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #F7E473;
+  --color-light-on-secondary-container: #514700;
+  --color-light-tertiary: #036874;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #A5F2FF;
+  --color-light-on-tertiary-container: #004F58;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FCE588;
+  --color-light-on-background: #201C03;
+  --color-light-surface: #FFF9EA;
+  --color-light-surface-dim: #E3DBB2;
+  --color-light-surface-bright: #FFF9EA;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FDF4CA;
+  --color-light-surface-container: #F7EEC4;
+  --color-light-surface-container-high: #F2E9BF;
+  --color-light-surface-container-highest: #ECE3BA;
+  --color-light-on-surface: #201C03;
+  --color-light-surface-variant: #EAE2CE;
+  --color-light-on-surface-variant: #4B4738;
+  --color-light-outline: #7C7766;
+  --color-light-outline-variant: #CDC6B3;
+  --color-light-inverse-surface: #353114;
+  --color-light-inverse-on-surface: #FAF1C7;
+  --color-light-inverse-primary: #DCC66D;
+
+  --font-display: "Pangolin", "Fredoka", sans-serif;
+  --font-headline: "Fredoka", sans-serif;
+  --font-body: "Fredoka", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+}
+
+@layer base {
+  body {
+    background-color: #FFF9EA;
+    color: #201C03;
+    font-family: "Fredoka", sans-serif;
+  }
+
+  button,
+  a,
+  select,
+  input {
+    outline-color: #6E5E0C;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

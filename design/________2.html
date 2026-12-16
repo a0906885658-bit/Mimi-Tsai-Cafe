@@ -1,0 +1,560 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>結帳與付款確認 — Mimi Tsai Cafe</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f1c84c253e63d34d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pill-gold': '#E1D494',
+        'on-pill-gold': '#201C03',
+        'light-primary': '#6E5E0C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FCE588',
+        'light-on-primary-container': '#534600',
+        'light-secondary': '#6B5F00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F7E473',
+        'light-on-secondary-container': '#514700',
+        'light-tertiary': '#036874',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A5F2FF',
+        'light-on-tertiary-container': '#004F58',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCE588',
+        'light-on-background': '#201C03',
+        'light-surface': '#FFF9EA',
+        'light-surface-dim': '#E3DBB2',
+        'light-surface-bright': '#FFF9EA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FDF4CA',
+        'light-surface-container': '#F7EEC4',
+        'light-surface-container-high': '#F2E9BF',
+        'light-surface-container-highest': '#ECE3BA',
+        'light-on-surface': '#201C03',
+        'light-surface-variant': '#EAE2CE',
+        'light-on-surface-variant': '#4B4738',
+        'light-outline': '#7C7766',
+        'light-outline-variant': '#CDC6B3',
+        'light-inverse-surface': '#353114',
+        'light-inverse-on-surface': '#FAF1C7',
+        'light-inverse-primary': '#DCC66D',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#3A3000',
+        'dark-primary-container': '#F9E285',
+        'dark-on-primary-container': '#746413',
+        'dark-secondary': '#DAC75A',
+        'dark-on-secondary': '#383000',
+        'dark-secondary-container': '#7F7000',
+        'dark-on-secondary-container': '#FFF5C9',
+        'dark-tertiary': '#FFFFFF',
+        'dark-on-tertiary': '#00363D',
+        'dark-tertiary-container': '#A2EFFC',
+        'dark-on-tertiary-container': '#136F7A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#171400',
+        'dark-on-background': '#ECE3BA',
+        'dark-surface': '#171400',
+        'dark-surface-dim': '#171400',
+        'dark-surface-bright': '#3E3A1C',
+        'dark-surface-container-lowest': '#110E00',
+        'dark-surface-container-low': '#201C03',
+        'dark-surface-container': '#242006',
+        'dark-surface-container-high': '#2E2A0E',
+        'dark-surface-container-highest': '#3A3518',
+        'dark-on-surface': '#ECE3BA',
+        'dark-surface-variant': '#4B4738',
+        'dark-on-surface-variant': '#CDC6B3',
+        'dark-outline': '#97907F',
+        'dark-outline-variant': '#4B4738',
+        'dark-inverse-surface': '#ECE3BA',
+        'dark-inverse-on-surface': '#353114',
+        'dark-inverse-primary': '#6E5E0C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Pangolin"', 'sans-serif'],
+        'headline': ['"Fredoka"', 'sans-serif'],
+        'title': ['"Fredoka"', 'sans-serif'],
+        'body': ['"Fredoka"', 'sans-serif'],
+        'label': ['"Fredoka"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Pangolin&amp;family=Fredoka:wght@400;500;600&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-24">
+
+    <!-- Contextual Header -->
+    <header class="px-gutter-lg pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant">
+      <a href="../cat-cafe-app-menu/OrderingMenu.html" aria-label="返回菜單" class="inline-flex items-center gap-gutter-xs text-light-on-surface hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        <span class="font-headline text-title-md" data-design-text-token="title-md">結帳確認</span>
+      </a>
+      <select id="checkout-table-select" aria-label="選擇座位桌號" class="px-gutter-md py-gutter-xs rounded-full bg-pill-gold text-on-pill-gold border border-light-outline font-body text-label-md pr-gutter-lg cursor-pointer">
+        <option value="A1 窗邊桌" selected>A1 窗邊桌</option>
+        <option value="A2 窗邊桌">A2 窗邊桌</option>
+        <option value="B1 貓窩沙發">B1 貓窩沙發</option>
+        <option value="B2 貓窩沙發">B2 貓窩沙發</option>
+        <option value="C1 木質吧檯">C1 木質吧檯</option>
+        <option value="外帶自取">外帶自取</option>
+      </select>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-gutter-lg py-gutter-md flex flex-col gap-gutter-md flex-1">
+
+      <!-- Dining Mode -->
+      <section aria-labelledby="mode-title" class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+        <h1 id="mode-title" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">用餐方式</h1>
+        <div class="grid grid-cols-2 gap-gutter-xs">
+          <button id="dine-table-btn" type="button" data-mode="dine" aria-pressed="true" class="mode-btn py-gutter-xs rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface font-body text-label-md">內用 · A1 窗邊桌</button>
+          <button type="button" data-mode="takeout" aria-pressed="false" class="mode-btn py-gutter-xs rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant font-body text-label-md">外帶自取</button>
+        </div>
+      </section>
+
+      <!-- Order Items Summary -->
+      <section aria-labelledby="summary-title" class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+        <h2 id="summary-title" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">餐點明細</h2>
+        <ul class="flex flex-col gap-gutter-xs border-b border-light-outline-variant pb-gutter-sm">
+          <li class="flex items-center justify-between">
+            <div class="flex flex-col">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">睡喵香草拿鐵 × 1</span>
+              <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">微糖 · 熱飲</span>
+            </div>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 160</span>
+          </li>
+          <li class="flex items-center justify-between">
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">焦糖布丁 × 1</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 100</span>
+          </li>
+        </ul>
+        <div class="flex flex-col gap-gutter-xs border-b border-light-outline-variant pb-gutter-sm">
+          <label for="checkout-coupon-select" class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">優惠券 / 折抵（選填）</label>
+          <select id="checkout-coupon-select" class="w-full rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-xs font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary cursor-pointer">
+            <option value="none" data-discount="0" data-label="未使用優惠券">不使用優惠券</option>
+            <option value="weekday88" data-discount="19" data-label="平日飲品 88 折優惠券" selected>平日飲品 88 折優惠券（折抵 NT$ 19）</option>
+            <option value="points30" data-discount="30" data-label="貓掌點數折抵">貓掌點數折抵（折抵 NT$ 30）</option>
+          </select>
+        </div>
+        <div class="flex flex-col gap-gutter-xs border-b border-light-outline-variant pb-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">餐點小計</span>
+            <span class="font-mono text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">NT$ 260</span>
+          </div>
+          <div id="checkout-discount-row" class="flex items-center justify-between">
+            <span id="checkout-discount-label" class="font-body text-label-md text-light-primary" data-design-text-token="label-md">平日飲品 88 折優惠券</span>
+            <span id="checkout-discount-val" class="font-mono text-body-md text-light-primary tabular-nums" data-design-text-token="body-md">-NT$ 19</span>
+          </div>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="order-note" class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">備註給店員（選填）</label>
+          <input id="order-note" type="text" placeholder="例如：甜點請與飲品同時送上" class="w-full rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-xs font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-light-primary">
+        </div>
+      </section>
+
+      <!-- Payment Method -->
+      <section aria-labelledby="pay-title" class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+        <h2 id="pay-title" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">付款方式</h2>
+        <div class="flex flex-col gap-gutter-xs">
+          <label class="pay-card flex items-center justify-between p-gutter-sm rounded-md bg-light-surface border border-light-on-surface cursor-pointer">
+            <span class="flex items-center gap-gutter-xs">
+              <input type="radio" name="pay" value="linepay" checked class="pay-radio text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">LINE Pay 行動支付</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">qr_code_2</span>
+          </label>
+          <label class="pay-card flex items-center justify-between p-gutter-sm rounded-md bg-light-surface border border-light-outline-variant cursor-pointer">
+            <span class="flex items-center gap-gutter-xs">
+              <input type="radio" name="pay" value="applepay" class="pay-radio text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Apple Pay</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">contactless</span>
+          </label>
+          <label class="pay-card flex items-center justify-between p-gutter-sm rounded-md bg-light-surface border border-light-outline-variant cursor-pointer">
+            <span class="flex items-center gap-gutter-xs">
+              <input type="radio" name="pay" value="counter" class="pay-radio text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">櫃檯現金結帳</span>
+            </span>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">payments</span>
+          </label>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Pay Bar -->
+    <div class="fixed bottom-0 left-0 right-0 z-30 bg-light-surface border-t border-light-outline-variant p-gutter-md">
+      <div class="max-w-md mx-auto flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col">
+          <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">應付金額</span>
+          <span id="checkout-total" class="font-mono text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">NT$ 241</span>
+        </div>
+        <button id="open-pay-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="flex-1 inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-lg rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface font-body text-label-lg">
+          <span data-design-text-token="label-lg">確認送出付款</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Payment Gateway / Counter Checkout Overlay -->
+  <div id="pay-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title" class="hidden fixed inset-0 z-40 bg-light-surface overflow-y-auto">
+    <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-gutter-xl">
+      <header class="px-gutter-lg pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant">
+        <button id="pm-close-btn" type="button" aria-label="返回結帳" class="inline-flex items-center gap-gutter-xs text-light-on-surface hover:text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+          <span id="pm-header-label" class="font-headline text-title-md" data-design-text-token="title-md">行動支付</span>
+        </button>
+        <span id="pm-badge" class="px-gutter-md py-gutter-xs rounded-full bg-pill-gold text-on-pill-gold border border-light-outline font-body text-label-md" data-design-text-token="label-md">LINE Pay</span>
+      </header>
+
+      <main class="px-gutter-lg py-gutter-lg flex flex-col gap-gutter-md flex-1">
+        <section class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col items-center text-center gap-gutter-sm">
+          <span id="pm-icon" class="material-symbols-outlined text-headline-lg text-light-primary" style="font-size: 40px; width: 1em; height: 1em;" aria-hidden="true">qr_code_2</span>
+          <h2 id="pm-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">LINE Pay 掃碼付款</h2>
+          <p id="pm-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            請確認下方付款資訊與 QR Code，點擊確認後將完成扣款並開始製作餐點。
+          </p>
+
+          <!-- Customer LINE Pay System Wallet (shown only for LINE Pay) -->
+          <div id="pm-linepay-wallet" class="hidden w-full rounded-md bg-light-surface border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm mt-gutter-xs text-left">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-xs">
+              <span class="inline-flex items-center gap-gutter-xs font-body text-label-md text-light-on-surface" data-design-text-token="label-md">
+                <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">verified_user</span>
+                <span>已跳轉至您的 LINE Pay 系統</span>
+              </span>
+              <span class="font-body text-label-md text-light-primary" data-design-text-token="label-md">安全連線</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">選擇扣款帳戶</span>
+              <label class="flex items-center justify-between p-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                <span class="flex items-center gap-gutter-xs">
+                  <input type="radio" name="lp-source" value="中信 LINE Pay 卡 •••• 7712" checked class="lp-source-radio text-light-primary focus:ring-light-primary">
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">中信 LINE Pay 卡 •••• 7712</span>
+                </span>
+              </label>
+              <label class="flex items-center justify-between p-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                <span class="flex items-center gap-gutter-xs">
+                  <input type="radio" name="lp-source" value="iPASS MONEY 餘額（NT$ 1,280）" class="lp-source-radio text-light-primary focus:ring-light-primary">
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">iPASS MONEY 餘額（NT$ 1,280）</span>
+                </span>
+              </label>
+            </div>
+
+            <label class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant cursor-pointer">
+              <span class="flex flex-col">
+                <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">使用 LINE POINTS 折抵</span>
+                <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">現有 45 點 · 本次可折抵 20 點 (NT$ 20)</span>
+              </span>
+              <input id="lp-points-toggle" type="checkbox" class="rounded text-light-primary focus:ring-light-primary">
+            </label>
+          </div>
+
+          <!-- Scannable Payment QR Code Box -->
+          <div id="pm-qr-box" class="w-full rounded-md bg-light-surface border border-light-outline-variant p-gutter-md flex flex-col items-center gap-gutter-xs mt-gutter-xs">
+            <span class="material-symbols-outlined text-light-on-surface" style="font-size: 112px; width: 1em; height: 1em;" aria-hidden="true">qr_code_2</span>
+            <span id="pm-qr-label" class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">LINE Pay 付款條碼 · 掃描即時扣款</span>
+            <span id="pm-qr-code" class="font-mono text-body-md text-light-on-surface tracking-widest tabular-nums" data-design-text-token="body-md">LP-2026-0821-4829</span>
+          </div>
+
+          <div class="w-full rounded-md bg-light-surface border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs mt-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">商店名稱</span>
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Mimi Tsai Cafe</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span id="pm-ref-label" class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">付款帳戶</span>
+              <span id="pm-ref-val" class="font-mono text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">LINE Pay 餘額 / 綁定信用卡</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">餐點小計</span>
+              <span class="font-mono text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">NT$ 260</span>
+            </div>
+            <div id="pm-discount-row" class="flex items-center justify-between">
+              <span id="pm-discount-label" class="font-body text-label-md text-light-primary" data-design-text-token="label-md">平日飲品 88 折優惠券</span>
+              <span id="pm-discount-val" class="font-mono text-body-md text-light-primary tabular-nums" data-design-text-token="body-md">-NT$ 19</span>
+            </div>
+            <div class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-xs mt-gutter-xs">
+              <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">應付總額</span>
+              <span id="pm-total" class="font-mono text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">NT$ 241</span>
+            </div>
+          </div>
+        </section>
+
+        <a id="pm-confirm-link" href="../cat-cafe-app-order-status/OrderStatus.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm py-gutter-sm px-gutter-lg rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface font-body text-label-lg">
+          <span id="pm-cta-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+          <span id="pm-cta-text" data-design-text-token="label-lg">確認 LINE Pay 付款</span>
+        </a>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var tableSelect = document.getElementById('checkout-table-select');
+      var dineBtn = document.getElementById('dine-table-btn');
+      var couponSelect = document.getElementById('checkout-coupon-select');
+      var lpPointsToggle = document.getElementById('lp-points-toggle');
+      var lpWalletBox = document.getElementById('pm-linepay-wallet');
+      var subtotal = 260;
+      var currentPayMode = 'linepay';
+
+      function getCouponInfo() {
+        if (!couponSelect) return { discount: 0, label: '未使用優惠券' };
+        var opt = couponSelect.options[couponSelect.selectedIndex];
+        return {
+          discount: Number(opt.getAttribute('data-discount') || 0),
+          label: opt.getAttribute('data-label') || '未使用優惠券'
+        };
+      }
+
+      function syncPricing() {
+        var info = getCouponInfo();
+        var checkoutFinal = Math.max(0, subtotal - info.discount);
+        var discountRow = document.getElementById('checkout-discount-row');
+        var discountLabel = document.getElementById('checkout-discount-label');
+        var discountVal = document.getElementById('checkout-discount-val');
+        var checkoutTotal = document.getElementById('checkout-total');
+
+        if (discountRow) {
+          discountRow.classList.toggle('hidden', info.discount === 0);
+        }
+        if (discountLabel) discountLabel.textContent = info.label;
+        if (discountVal) discountVal.textContent = '-NT$ ' + info.discount;
+        if (checkoutTotal) checkoutTotal.textContent = 'NT$ ' + checkoutFinal;
+
+        var lpPoints = (currentPayMode === 'linepay' && lpPointsToggle && lpPointsToggle.checked) ? 20 : 0;
+        var totalDiscount = info.discount + lpPoints;
+        var pmFinal = Math.max(0, subtotal - totalDiscount);
+
+        var pmDiscountRow = document.getElementById('pm-discount-row');
+        var pmDiscountLabel = document.getElementById('pm-discount-label');
+        var pmDiscountVal = document.getElementById('pm-discount-val');
+        var pmTotal = document.getElementById('pm-total');
+        if (pmDiscountRow) pmDiscountRow.classList.toggle('hidden', totalDiscount === 0);
+        if (pmDiscountLabel) {
+          pmDiscountLabel.textContent = lpPoints > 0
+            ? (info.discount > 0 ? info.label + ' + LINE POINTS' : 'LINE POINTS 折抵')
+            : info.label;
+        }
+        if (pmDiscountVal) pmDiscountVal.textContent = '-NT$ ' + totalDiscount;
+        if (pmTotal) pmTotal.textContent = 'NT$ ' + pmFinal;
+
+        if (currentPayMode === 'linepay') {
+          var ctaTextEl = document.getElementById('pm-cta-text');
+          if (ctaTextEl) ctaTextEl.textContent = '授權 LINE Pay 付款 NT$ ' + pmFinal;
+        }
+      }
+
+      if (couponSelect) {
+        couponSelect.addEventListener('change', syncPricing);
+        syncPricing();
+      }
+      if (lpPointsToggle) {
+        lpPointsToggle.addEventListener('change', syncPricing);
+      }
+      document.querySelectorAll('.lp-source-radio').forEach(function (r) {
+        r.addEventListener('change', function () {
+          if (currentPayMode === 'linepay' && r.checked) {
+            document.getElementById('pm-ref-val').textContent = r.value;
+          }
+        });
+      });
+
+      function setMode(mode) {
+        document.querySelectorAll('.mode-btn').forEach(function (b) {
+          var active = b.getAttribute('data-mode') === mode;
+          b.setAttribute('aria-pressed', String(active));
+          b.classList.toggle('bg-pill-gold', active);
+          b.classList.toggle('text-on-pill-gold', active);
+          b.classList.toggle('border-light-on-surface', active);
+          b.classList.toggle('bg-light-surface', !active);
+          b.classList.toggle('border-light-outline-variant', !active);
+        });
+      }
+
+      if (tableSelect && dineBtn) {
+        tableSelect.addEventListener('change', function () {
+          var val = tableSelect.value;
+          if (val === '外帶自取') {
+            setMode('takeout');
+          } else {
+            dineBtn.textContent = '內用 · ' + val;
+            setMode('dine');
+          }
+        });
+      }
+
+      document.querySelectorAll('.mode-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setMode(btn.getAttribute('data-mode'));
+        });
+      });
+
+      document.querySelectorAll('.pay-radio').forEach(function (radio) {
+        radio.addEventListener('change', function () {
+          document.querySelectorAll('.pay-card').forEach(function (card) {
+            var checked = card.querySelector('.pay-radio').checked;
+            card.classList.toggle('border-light-on-surface', checked);
+            card.classList.toggle('border-light-outline-variant', !checked);
+          });
+        });
+      });
+
+      var payViews = {
+        linepay: {
+          header: 'LINE Pay 安全付款系統',
+          badge: 'LINE Pay',
+          icon: 'verified_user',
+          title: 'LINE Pay 會員付款授權',
+          desc: '已切換至您的 LINE Pay 系統，請選擇扣款帳戶與點數折抵後完成授權付款。',
+          qrLabel: 'LINE Pay 交易憑證 QR Code',
+          qrCode: 'LP-2026-0821-4829',
+          refLabel: '扣款帳戶',
+          refVal: '中信 LINE Pay 卡 •••• 7712',
+          ctaIcon: 'lock',
+          ctaText: '授權 LINE Pay 付款'
+        },
+        applepay: {
+          header: 'Apple Pay 結帳',
+          badge: 'Apple Pay',
+          icon: 'contactless',
+          title: 'Apple Pay 感應付款',
+          desc: '請確認折抵明細並使用 Face ID 驗證，或出示下方電子憑證 QR Code。',
+          qrLabel: 'Apple Pay 電子付款憑證 QR Code',
+          qrCode: 'AP-2026-0821-9014',
+          refLabel: '付款卡片',
+          refVal: 'Visa •••• 4829',
+          ctaIcon: 'face',
+          ctaText: '透過 Face ID 確認付款'
+        },
+        counter: {
+          header: '櫃檯現金結帳',
+          badge: '待櫃檯付款',
+          icon: 'storefront',
+          title: '請至櫃檯結帳 · 單號 #A-082',
+          desc: '請將此單號與 QR Code 出示給櫃檯店員掃描核對金額，付款後即可查看取餐進度。',
+          qrLabel: '櫃檯收銀掃描 QR Code',
+          qrCode: 'POS-A082-2026',
+          refLabel: '櫃檯結帳單號',
+          refVal: '#A-082（現金付款）',
+          ctaIcon: 'receipt_long',
+          ctaText: '已完成櫃檯結帳 · 查看取餐進度'
+        }
+      };
+
+      var payModal = document.getElementById('pay-modal');
+      document.getElementById('open-pay-btn').addEventListener('click', function () {
+        var selected = document.querySelector('.pay-radio:checked');
+        currentPayMode = selected ? selected.value : 'linepay';
+        var v = payViews[currentPayMode] || payViews.linepay;
+
+        if (lpWalletBox) {
+          lpWalletBox.classList.toggle('hidden', currentPayMode !== 'linepay');
+        }
+
+        document.getElementById('pm-header-label').textContent = v.header;
+        document.getElementById('pm-badge').textContent = v.badge;
+        document.getElementById('pm-icon').textContent = v.icon;
+        document.getElementById('pm-title').textContent = v.title;
+        document.getElementById('pm-desc').textContent = v.desc;
+        document.getElementById('pm-qr-label').textContent = v.qrLabel;
+        document.getElementById('pm-qr-code').textContent = v.qrCode;
+        document.getElementById('pm-ref-label').textContent = v.refLabel;
+        if (currentPayMode === 'linepay') {
+          var checkedSource = document.querySelector('.lp-source-radio:checked');
+          document.getElementById('pm-ref-val').textContent = checkedSource ? checkedSource.value : v.refVal;
+        } else {
+          document.getElementById('pm-ref-val').textContent = v.refVal;
+        }
+        document.getElementById('pm-cta-icon').textContent = v.ctaIcon;
+        document.getElementById('pm-cta-text').textContent = v.ctaText;
+
+        syncPricing();
+        payModal.classList.remove('hidden');
+      });
+
+      document.getElementById('pm-close-btn').addEventListener('click', function () {
+        payModal.classList.add('hidden');
+      });
+    })();
+  </script>
+
+
+</body></html>

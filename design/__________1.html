@@ -1,0 +1,316 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>訂單確認與取餐進度 — Mimi Tsai Cafe</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f1c84c253e63d34d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pill-gold': '#E1D494',
+        'on-pill-gold': '#201C03',
+        'light-primary': '#6E5E0C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FCE588',
+        'light-on-primary-container': '#534600',
+        'light-secondary': '#6B5F00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F7E473',
+        'light-on-secondary-container': '#514700',
+        'light-tertiary': '#036874',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A5F2FF',
+        'light-on-tertiary-container': '#004F58',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCE588',
+        'light-on-background': '#201C03',
+        'light-surface': '#FFF9EA',
+        'light-surface-dim': '#E3DBB2',
+        'light-surface-bright': '#FFF9EA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FDF4CA',
+        'light-surface-container': '#F7EEC4',
+        'light-surface-container-high': '#F2E9BF',
+        'light-surface-container-highest': '#ECE3BA',
+        'light-on-surface': '#201C03',
+        'light-surface-variant': '#EAE2CE',
+        'light-on-surface-variant': '#4B4738',
+        'light-outline': '#7C7766',
+        'light-outline-variant': '#CDC6B3',
+        'light-inverse-surface': '#353114',
+        'light-inverse-on-surface': '#FAF1C7',
+        'light-inverse-primary': '#DCC66D',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#3A3000',
+        'dark-primary-container': '#F9E285',
+        'dark-on-primary-container': '#746413',
+        'dark-secondary': '#DAC75A',
+        'dark-on-secondary': '#383000',
+        'dark-secondary-container': '#7F7000',
+        'dark-on-secondary-container': '#FFF5C9',
+        'dark-tertiary': '#FFFFFF',
+        'dark-on-tertiary': '#00363D',
+        'dark-tertiary-container': '#A2EFFC',
+        'dark-on-tertiary-container': '#136F7A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#171400',
+        'dark-on-background': '#ECE3BA',
+        'dark-surface': '#171400',
+        'dark-surface-dim': '#171400',
+        'dark-surface-bright': '#3E3A1C',
+        'dark-surface-container-lowest': '#110E00',
+        'dark-surface-container-low': '#201C03',
+        'dark-surface-container': '#242006',
+        'dark-surface-container-high': '#2E2A0E',
+        'dark-surface-container-highest': '#3A3518',
+        'dark-on-surface': '#ECE3BA',
+        'dark-surface-variant': '#4B4738',
+        'dark-on-surface-variant': '#CDC6B3',
+        'dark-outline': '#97907F',
+        'dark-outline-variant': '#4B4738',
+        'dark-inverse-surface': '#ECE3BA',
+        'dark-inverse-on-surface': '#353114',
+        'dark-inverse-primary': '#6E5E0C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Pangolin"', 'sans-serif'],
+        'headline': ['"Fredoka"', 'sans-serif'],
+        'title': ['"Fredoka"', 'sans-serif'],
+        'body': ['"Fredoka"', 'sans-serif'],
+        'label': ['"Fredoka"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Pangolin&amp;family=Fredoka:wght@400;500;600&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-24">
+
+    <!-- Contextual Header -->
+    <header class="px-gutter-lg pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant">
+      <a href="../cat-cafe-app-menu/OrderingMenu.html" aria-label="返回菜單" class="inline-flex items-center gap-gutter-xs text-light-on-surface hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        <span class="font-headline text-title-md" data-design-text-token="title-md">訂單進度</span>
+      </a>
+      <span class="px-gutter-md py-gutter-xs rounded-full bg-pill-gold text-on-pill-gold border border-light-outline font-body text-label-md" data-design-text-token="label-md">A1 窗邊桌</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-gutter-lg py-gutter-lg flex flex-col gap-gutter-md flex-1">
+
+      <!-- Card 1: Pickup Number & ETA -->
+      <section aria-label="取餐號碼" class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col items-center text-center gap-gutter-xs">
+        <span class="px-gutter-md py-gutter-xs rounded-full bg-pill-gold text-on-pill-gold border border-light-outline font-body text-label-md" data-design-text-token="label-md">訂單已確認</span>
+        <h1 class="font-mono text-display-lg-mobile text-light-on-surface tabular-nums pt-gutter-xs" data-design-text-token="display-lg-mobile">
+          取餐號 #A08
+        </h1>
+        <p id="eta-text" class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">
+          預計 8–10 分鐘完成 · 由服務員送上桌
+        </p>
+      </section>
+
+      <!-- Card 2: Preparation Progress -->
+      <section aria-labelledby="progress-heading" class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="progress-heading" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">餐點製作進度</h2>
+          <button id="next-step-btn" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline font-body text-label-md text-light-on-surface hover:bg-pill-gold">
+            <span data-design-text-token="label-md">更新進度</span>
+          </button>
+        </div>
+
+        <ol class="flex flex-col gap-gutter-sm">
+          <li class="step-row flex items-center gap-gutter-md">
+            <span class="step-icon w-8 h-8 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">check</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">已收到您的點餐訂單</span>
+              <span class="font-body text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">16:18 · 櫃檯已確認</span>
+            </div>
+          </li>
+
+          <li id="step-2" class="step-row flex items-center gap-gutter-md">
+            <span id="step-2-icon" class="w-8 h-8 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">local_cafe</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">手沖咖啡與餐點製作中</span>
+              <span id="step-2-sub" class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">進行中 · 貓咪店長監督中</span>
+            </div>
+          </li>
+
+          <li id="step-3" class="step-row flex items-center gap-gutter-md">
+            <span id="step-3-icon" class="w-8 h-8 rounded-full bg-light-surface text-light-on-surface-variant border border-light-outline-variant flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">room_service</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">餐點完成，準備送上桌</span>
+              <span id="step-3-sub" class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">即將為您送達 A1 窗邊桌</span>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Card 3: Order Summary -->
+      <section aria-labelledby="items-heading" class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+        <h2 id="items-heading" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">訂單明細</h2>
+
+        <ul class="flex flex-col gap-gutter-xs border-b border-light-outline-variant pb-gutter-sm">
+          <li class="flex items-center justify-between">
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">睡喵香草拿鐵 × 1</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 160</span>
+          </li>
+          <li class="flex items-center justify-between">
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">焦糖布丁 × 1</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 100</span>
+          </li>
+        </ul>
+
+        <div class="flex items-center justify-between pt-gutter-xs">
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">訂單總金額</span>
+          <span class="font-mono text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">NT$ 260</span>
+        </div>
+      </section>
+
+      <!-- Action Buttons -->
+      <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+        <a href="../cat-cafe-app-cats/CatStories.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm py-gutter-sm px-gutter-lg rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface font-body text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">pets</span>
+          <span data-design-text-token="label-lg">候餐同時看看貓咪由來</span>
+        </a>
+      </div>
+
+    </main>
+
+    <!-- Shared Bottom Navigation -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 left-0 right-0 z-30 bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-md mx-auto grid grid-cols-4 py-gutter-xs px-gutter-sm">
+        <a href="../cat-cafe-app-home/HomeIntro.html" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">storefront</span>
+          <span class="font-body text-label-md" data-design-text-token="label-md">店內簡介</span>
+        </a>
+        <a href="../cat-cafe-app-cats/CatStories.html" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">pets</span>
+          <span class="font-body text-label-md" data-design-text-token="label-md">貓咪由來</span>
+        </a>
+        <a href="../cat-cafe-app-menu/OrderingMenu.html" aria-current="page" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_cafe</span>
+          <span class="font-body text-label-md" data-design-text-token="label-md">線上點餐</span>
+        </a>
+        <a href="../cat-cafe-app-rewards/MemberRewards.html" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">loyalty</span>
+          <span class="font-body text-label-md" data-design-text-token="label-md">會員集點</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      var done = false;
+      var btn = document.getElementById('next-step-btn');
+      var eta = document.getElementById('eta-text');
+      var step2Icon = document.getElementById('step-2-icon');
+      var step2Sub = document.getElementById('step-2-sub');
+      var step3Icon = document.getElementById('step-3-icon');
+      var step3Sub = document.getElementById('step-3-sub');
+
+      btn.addEventListener('click', function () {
+        done = !done;
+        if (done) {
+          eta.textContent = '餐點已完成 · 請享用美味下午茶';
+          step2Icon.innerHTML = '<span class="material-symbols-outlined text-body-lg" aria-hidden="true">check</span>';
+          step2Sub.textContent = '已完成製作';
+          step3Icon.classList.remove('bg-light-surface', 'text-light-on-surface-variant', 'border-light-outline-variant');
+          step3Icon.classList.add('bg-pill-gold', 'text-on-pill-gold', 'border-light-on-surface');
+          step3Icon.innerHTML = '<span class="material-symbols-outlined text-body-lg" aria-hidden="true">check</span>';
+          step3Sub.textContent = '已送達 A1 窗邊桌';
+        } else {
+          eta.textContent = '預計 8–10 分鐘完成 · 由服務員送上桌';
+          step2Icon.innerHTML = '<span class="material-symbols-outlined text-body-lg" aria-hidden="true">local_cafe</span>';
+          step2Sub.textContent = '進行中 · 貓咪店長監督中';
+          step3Icon.classList.add('bg-light-surface', 'text-light-on-surface-variant', 'border-light-outline-variant');
+          step3Icon.classList.remove('bg-pill-gold', 'text-on-pill-gold', 'border-light-on-surface');
+          step3Icon.innerHTML = '<span class="material-symbols-outlined text-body-lg" aria-hidden="true">room_service</span>';
+          step3Sub.textContent = '即將為您送達 A1 窗邊桌';
+        }
+      });
+    })();
+  </script>
+
+
+
+</body></html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>啟動歡迎頁 — Mimi Tsai Cafe</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f1c84c253e63d34d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pill-gold': '#E1D494',
+        'on-pill-gold': '#201C03',
+        'light-primary': '#6E5E0C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FCE588',
+        'light-on-primary-container': '#534600',
+        'light-secondary': '#6B5F00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F7E473',
+        'light-on-secondary-container': '#514700',
+        'light-tertiary': '#036874',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A5F2FF',
+        'light-on-tertiary-container': '#004F58',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCE588',
+        'light-on-background': '#201C03',
+        'light-surface': '#FFF9EA',
+        'light-surface-dim': '#E3DBB2',
+        'light-surface-bright': '#FFF9EA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FDF4CA',
+        'light-surface-container': '#F7EEC4',
+        'light-surface-container-high': '#F2E9BF',
+        'light-surface-container-highest': '#ECE3BA',
+        'light-on-surface': '#201C03',
+        'light-surface-variant': '#EAE2CE',
+        'light-on-surface-variant': '#4B4738',
+        'light-outline': '#7C7766',
+        'light-outline-variant': '#CDC6B3',
+        'light-inverse-surface': '#353114',
+        'light-inverse-on-surface': '#FAF1C7',
+        'light-inverse-primary': '#DCC66D',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#3A3000',
+        'dark-primary-container': '#F9E285',
+        'dark-on-primary-container': '#746413',
+        'dark-secondary': '#DAC75A',
+        'dark-on-secondary': '#383000',
+        'dark-secondary-container': '#7F7000',
+        'dark-on-secondary-container': '#FFF5C9',
+        'dark-tertiary': '#FFFFFF',
+        'dark-on-tertiary': '#00363D',
+        'dark-tertiary-container': '#A2EFFC',
+        'dark-on-tertiary-container': '#136F7A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#171400',
+        'dark-on-background': '#ECE3BA',
+        'dark-surface': '#171400',
+        'dark-surface-dim': '#171400',
+        'dark-surface-bright': '#3E3A1C',
+        'dark-surface-container-lowest': '#110E00',
+        'dark-surface-container-low': '#201C03',
+        'dark-surface-container': '#242006',
+        'dark-surface-container-high': '#2E2A0E',
+        'dark-surface-container-highest': '#3A3518',
+        'dark-on-surface': '#ECE3BA',
+        'dark-surface-variant': '#4B4738',
+        'dark-on-surface-variant': '#CDC6B3',
+        'dark-outline': '#97907F',
+        'dark-outline-variant': '#4B4738',
+        'dark-inverse-surface': '#ECE3BA',
+        'dark-inverse-on-surface': '#353114',
+        'dark-inverse-primary': '#6E5E0C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Pangolin"', 'sans-serif'],
+        'headline': ['"Fredoka"', 'sans-serif'],
+        'title': ['"Fredoka"', 'sans-serif'],
+        'body': ['"Fredoka"', 'sans-serif'],
+        'label': ['"Fredoka"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Pangolin&amp;family=Fredoka:wght@400;500;600&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <main class="min-h-screen max-w-md mx-auto bg-light-surface px-gutter-xl py-section flex flex-col items-center justify-between text-center">
+
+    <!-- Top Subtle Status -->
+    <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant">
+      <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="營業中" class="inline-block w-2 h-2 rounded-full bg-light-primary shrink-0"></span>
+      <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">今日營業中 · 11:00 – 20:30</span>
+    </div>
+
+    <!-- Center Cat Café Emblem & Brand -->
+    <section aria-label="品牌標誌" class="flex flex-col items-center gap-gutter-lg my-auto">
+      <div class="w-56 h-56 rounded-full bg-light-surface-container-low border-2 border-pill-gold p-gutter-md flex items-center justify-center overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhxz3Zkw_ens5ScJd6Q1B4LcA5870q6OzzwlWE3x_g0n5_ezIXhgt2Gwx3KC1Cpy0Qu348gPJ8u2Ol4gAzqKHVRb5vZK4xIlpbTPiRhaVDBJjfYswolyCA74oApETpOCKV7KHsX_-HpteCDFP1ATaGFatF0qzgy6UEQ_xqaUQesenjNdh8Fug2zZBPkdaZvu5ICIQnf6f5HVRhoJs6kRD4gVrFDoRb4vI86FMmJJKXD7PNl5DtjQyt" alt="Mimi Tsai Cafe插畫標誌" class="w-full h-full object-contain rounded-full" data-stitch-original-src="c745f9c917a979f5===../../images/cat_cafe_logo.jpg">
+      </div>
+
+      <div class="flex flex-col items-center gap-gutter-xs">
+        <h1 class="font-headline text-display-lg-mobile text-light-on-surface text-balance" data-design-text-token="display-lg-mobile">Mimi Tsai Cafe </h1>
+        <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+          陽光、手沖咖啡與貓咪的慢活角落
+        </p>
+      </div>
+    </section>
+
+    <!-- Bottom Enter CTA -->
+    <div class="w-full flex flex-col items-center gap-gutter-sm">
+      <a href="../cat-cafe-app-home/HomeIntro.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm py-gutter-md px-gutter-lg rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface font-body text-label-lg transition-transform duration-state-change active:scale-95">
+        <span data-design-text-token="label-lg">進入點餐</span>
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+      </a>
+      <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">內用掃碼點餐 · 外帶自取</span>
+    </div>
+
+  </main>
+
+
+
+</body></html>

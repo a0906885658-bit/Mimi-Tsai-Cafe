@@ -1,0 +1,856 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>線上點餐菜單 — Mimi Tsai Cafe</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f1c84c253e63d34d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pill-gold': '#E1D494',
+        'on-pill-gold': '#201C03',
+        'light-primary': '#6E5E0C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FCE588',
+        'light-on-primary-container': '#534600',
+        'light-secondary': '#6B5F00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F7E473',
+        'light-on-secondary-container': '#514700',
+        'light-tertiary': '#036874',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A5F2FF',
+        'light-on-tertiary-container': '#004F58',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCE588',
+        'light-on-background': '#201C03',
+        'light-surface': '#FFF9EA',
+        'light-surface-dim': '#E3DBB2',
+        'light-surface-bright': '#FFF9EA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FDF4CA',
+        'light-surface-container': '#F7EEC4',
+        'light-surface-container-high': '#F2E9BF',
+        'light-surface-container-highest': '#ECE3BA',
+        'light-on-surface': '#201C03',
+        'light-surface-variant': '#EAE2CE',
+        'light-on-surface-variant': '#4B4738',
+        'light-outline': '#7C7766',
+        'light-outline-variant': '#CDC6B3',
+        'light-inverse-surface': '#353114',
+        'light-inverse-on-surface': '#FAF1C7',
+        'light-inverse-primary': '#DCC66D',
+        'dark-primary': '#FFFFFF',
+        'dark-on-primary': '#3A3000',
+        'dark-primary-container': '#F9E285',
+        'dark-on-primary-container': '#746413',
+        'dark-secondary': '#DAC75A',
+        'dark-on-secondary': '#383000',
+        'dark-secondary-container': '#7F7000',
+        'dark-on-secondary-container': '#FFF5C9',
+        'dark-tertiary': '#FFFFFF',
+        'dark-on-tertiary': '#00363D',
+        'dark-tertiary-container': '#A2EFFC',
+        'dark-on-tertiary-container': '#136F7A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#171400',
+        'dark-on-background': '#ECE3BA',
+        'dark-surface': '#171400',
+        'dark-surface-dim': '#171400',
+        'dark-surface-bright': '#3E3A1C',
+        'dark-surface-container-lowest': '#110E00',
+        'dark-surface-container-low': '#201C03',
+        'dark-surface-container': '#242006',
+        'dark-surface-container-high': '#2E2A0E',
+        'dark-surface-container-highest': '#3A3518',
+        'dark-on-surface': '#ECE3BA',
+        'dark-surface-variant': '#4B4738',
+        'dark-on-surface-variant': '#CDC6B3',
+        'dark-outline': '#97907F',
+        'dark-outline-variant': '#4B4738',
+        'dark-inverse-surface': '#ECE3BA',
+        'dark-inverse-on-surface': '#353114',
+        'dark-inverse-primary': '#6E5E0C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Pangolin"', 'sans-serif'],
+        'headline': ['"Fredoka"', 'sans-serif'],
+        'title': ['"Fredoka"', 'sans-serif'],
+        'body': ['"Fredoka"', 'sans-serif'],
+        'label': ['"Fredoka"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Pangolin&amp;family=Fredoka:wght@400;500;600&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col pb-36">
+    <!-- Top App Bar -->
+    <header class="px-gutter-lg pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant">
+      <div class="flex items-center gap-gutter-xs">
+        <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="營業中" class="inline-block w-2.5 h-2.5 rounded-full bg-light-primary shrink-0"></span>
+        <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Mimi Tsai Cafe</span>
+      </div>
+      <select aria-label="選擇座位桌號" class="px-gutter-md py-gutter-xs rounded-full bg-pill-gold text-on-pill-gold border border-light-outline font-body text-label-md pr-gutter-lg cursor-pointer">
+        <option value="A1 窗邊桌" selected>A1 窗邊桌</option>
+        <option value="A2 窗邊桌">A2 窗邊桌</option>
+        <option value="B1 貓窩沙發">B1 貓窩沙發</option>
+        <option value="B2 貓窩沙發">B2 貓窩沙發</option>
+        <option value="C1 木質吧檯">C1 木質吧檯</option>
+        <option value="外帶自取">外帶自取</option>
+      </select>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-gutter-lg py-gutter-md flex flex-col gap-gutter-md flex-1">
+
+      <!-- Category Tabs -->
+      <nav aria-label="餐點分類" class="grid grid-cols-4 gap-gutter-xs">
+        <button type="button" data-cat="hot" aria-pressed="true" class="cat-tab py-gutter-xs rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface font-body text-label-md">
+          <span data-design-text-token="label-md">熱飲</span>
+        </button>
+        <button type="button" data-cat="cold" aria-pressed="false" class="cat-tab py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-body text-label-md">
+          <span data-design-text-token="label-md">冷飲</span>
+        </button>
+        <button type="button" data-cat="dessert" aria-pressed="false" class="cat-tab py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-body text-label-md">
+          <span data-design-text-token="label-md">甜點</span>
+        </button>
+        <button type="button" data-cat="cats" aria-pressed="false" class="cat-tab py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-body text-label-md">
+          <span data-design-text-token="label-md">貓咪互動</span>
+        </button>
+      </nav>
+
+      <!-- Hot Drinks Panel (Default Visible) -->
+      <section data-panel="hot" aria-labelledby="hot-title" class="cat-panel flex flex-col gap-gutter-sm">
+        <h1 id="hot-title" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">精選熱飲</h1>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBk9bAw9LELmRo0ZsY_a0PcJ9vzhbmpZITPhsO8uunwb4La_Bdkbrv5BHCSM_kpqT8522qFV24-DhWYV8PEXfeN0VFBHsHa-uoPS_06sci8Rw3oNj-89XUS5ATmmyH7bEmtDf3W4JOwIGwx1ybbfVCL05ADrZNhvkfQVTdioQ7qArTsDHnycD5XG9J0VJ0SMi54Jh3l0UUOpe7Rjt0o0xsBO39cWS38Y2tpYNNuOrsW_MOZf-njH97FAiBraPw" alt="睡喵香草拿鐵" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="3cb28257674271f3===../../images/drink_vanilla_latte.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">睡喵香草拿鐵</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">天然香草莢搭配綿密奶泡與中焙濃縮。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 160</span>
+              <button type="button" data-item="睡喵香草拿鐵" data-price="160" aria-label="加入睡喵香草拿鐵" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=vanilla-latte" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOx0W6QLt-F6HvXS8OrvmteWsSLRV7OMEU6q6rJWDAqqemV4TsSNh45215xKmBpRN0QHNMV6OPQyY6Gw1BwKSx7c-595z5f78Hut5TWxL4c5HxhCpzCTV7EjjC6dSYu9MLB-72TNeOOQ0ZHulMvl7gDlov3fEsq-Ob8arI_348bs1z7yDJfFNvollNbPbDEGjkAKT2pBgHqG37FDIOU8_Tv4lgdVHPXZ2VuxdhtsK3ka3dJBiGrdRHArk" alt="熱可可喵拿鐵" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="104e173142facf3c===../../images/drink_cocoa_cat.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">熱可可喵拿鐵</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">70% 法式濃醇可可，附立體貓咪拉花。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 150</span>
+              <button type="button" data-item="熱可可喵拿鐵" data-price="150" aria-label="加入熱可可喵拿鐵" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=cocoa-cat" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLPCWRBg0caMkk_F4fzXPzAFKTrOlONs4oIqXYaUx1511nfhC2vR1EK0IoSL026SD9tYvuMSKIGTT0177zJ2uYCMtdxbiwCPXwcknhMlL7lB-XdM_0FlFm4vpiKyK60vzANhr_h6FYKaiEQJEiLizaQEmtUwnKFbTvs56Tesq7lQXUtUOtx7bA8_ifuX_3psLy1ThQYXfIXebPHP_eUg2Wz6cySM0IMBcpCIoUZTBd0t4e34XggYZCpOJ2J2Y" alt="貓掌抹茶歐蕾" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="b0a2f358942ddb2e===../../images/drink_matcha_latte.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">貓掌抹茶歐蕾</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">京都宇治抹茶粉手刷現打，茶韻甘醇。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 160</span>
+              <button type="button" data-item="貓掌抹茶歐蕾" data-price="160" aria-label="加入貓掌抹茶歐蕾" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=matcha-latte" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA1WeT4FmWc5EIwjQr6xILQzR4yHloMs5vZH9rnZKpfx1zjG7xs47hCdRApQcUwg-xHOeAvdaSjkdMvGPqD75TrkOQD4C6nTzv6dwRqbAzcQVHj5RjJHsE86j3mxKizLK-cpzzvFSYp4U4BVVh_2K9Qq3zkJGBxdHUP30Dl-OGgO-DeNcFiBpECjp5hmc-Lxo-8ku5UQ5rTHmyEB-nws1aCIHwXbE4T_5D3FZn16XnlnU_DANdADk_79hQ5frZnNXgcwA" alt="小黑貓糖拿鐵" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="5d3b44cb5ea04b1d===../../images/drink_brown_sugar_latte.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">小黑貓糖拿鐵</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">沖繩黑糖慢熬炙燒奶霜，香甜不膩口。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 150</span>
+              <button type="button" data-item="小黑貓糖拿鐵" data-price="150" aria-label="加入小黑貓糖拿鐵" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=brown-sugar-latte" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIv-Kh4ewCE0TKpKqzQ5_c8Lar3gQIN4C3T8xDgYPV65Wn1JbKfazYP_y9GS5aOpsYYlvPFnegpxfO23qG-aV8lUaLp384iBtD-lIBC9kWBzo-SyexmUvK__nG0Y3wUQuMwDRtey_EXNSWzzhAJw9rVQ52huZhnHmK-r2jGXtYP_T9q6Cx0l9oyiL8AOPlh9CotUYTK7ULVFafKcZsDD7ybw6Srym-HhUd3xDVr-f6V-_WKwNPNd-ANA" alt="咪曬陽蜂蜜茶" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="4f0e69cb7d36d6f4===../../images/drink_honey_tea.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">咪曬陽蜂蜜茶</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">無咖啡因花果基底，搭配台灣龍眼蜜與鮮檸。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 130</span>
+              <button type="button" data-item="咪曬陽蜂蜜茶" data-price="130" aria-label="加入咪曬陽蜂蜜茶" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=honey-tea" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCW51OTZVJS1ryD3DfNMKIqlQSH2d_4VUFlIMlDJNNOTEfuRism7-CeorOgpZyAAJxnttCljI2zkFG-dV7RBeQyO9jO0PoX0vXG6TaRvny2qL_KC0yWQAyCPCh9zTomtpvUBe3uq1ZvizfExVbzqC899Da2JICC-4967ZcYV_aefikVyrsOD0SHvwbmiE4YrMYpfwjIuEm57ofYHyhWb_FIMGjavY73ZutM6iRFTQi9Q4Rx55GAgc9Fk6QlRPho" alt="焦糖貓爪拿鐵" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="1dbbdd64c88211c3===../../images/drink_caramel_latte.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">焦糖貓爪拿鐵</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">海鹽焦糖醬融入濃縮，附貓爪拉花。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 160</span>
+              <button type="button" data-item="焦糖貓爪拿鐵" data-price="160" aria-label="加入焦糖貓爪拿鐵" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=caramel-latte" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Cold Drinks Panel (Hidden by default) -->
+      <section data-panel="cold" aria-labelledby="cold-title" class="cat-panel hidden flex flex-col gap-gutter-sm">
+        <h2 id="cold-title" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">沁涼冷飲</h2>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYMdHzzVqRt6HDB9BiOQEYVv74zbIUsnnq4CzMGxoVjYPgT9gEBwX8qFH4OY6QgiouX7Nb9H47Hs2B6UFzMpdQhtg7VRV5k47yXEp2wkJqF4BSRKJvAdcMosMuJmwbMiwZfpiRVvILaNib9ezZCZP5iGI0BgGJ2Fvr0vT08EkWhHmBTcv4wimLcUG7Oywqqy4E3-6g2ZEnjG5ceHJmIidZ-8QbFlYlWxAs8sXy8-wS-F3GRalzvYxDXUcHeb-J9A" alt="黑貓騎士" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="4428f965dd87d415===../../images/drink_iced_americano.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">黑貓騎士</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">衣索比亞單品冰美式，帶清爽柑橘尾韻。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 130</span>
+              <button type="button" data-item="黑貓騎士" data-price="130" aria-label="加入黑貓騎士" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=iced-americano" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAVwg7zwwQBzDP9jYlgnnM0WCNpa-W0CW42on_4vJwgmUdInPCMyUh48HBR9z7AdaWydFYuz5VpsKhC1DBb43xLzpLqYYgaCSXxi87mFrGtl9UTWEHE4cI-uS7cPkGSimCQaiahlmur-8FjouwQzST-H3zAGRL_BjXZJoynaH47vNKARpXFiZEGjiFB-6J8ib1MlkiEAT962LpfCiXPB-AndnxcVRRVHTYEC4bVrp4uJq7dfvWZhdm5lOi6QnJq" alt="小貓踩奶奶茶" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="01d2073b48ad6306===../../images/drink_boba_milk_tea.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">小貓踩奶奶茶</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">阿薩姆鮮奶茶加入每日現煮黑糖珍珠。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 150</span>
+              <button type="button" data-item="小貓踩奶奶茶" data-price="150" aria-label="加入小貓踩奶奶茶" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=boba-milk-tea" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAw7xYGP7p2qa42PkSWLFR8-bQ78kJwAvkaybenJnTPXpq9ywDlCLkVDAdn5KSb4w732x4cKZt7zuBmvoaj9802PHpduqlYyVy6O6xgN1txxPY04xYVhMoIeV9AM7_GVwrdqkgG2aJuTjl--b11_fEFfMYlhTfV8od1wkUcHeoeFSV8dxzWlshWOy2dbl4Qd4dybn_uqRwphYrlzY6QMfR5WPihC3EReOI5J12XF6Ow5xKgODdO_UvkrTg" alt="貓咪追泡泡" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="a689fc458021b83a===../../images/drink_peach_soda.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">貓咪追泡泡</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">白桃果露與綿密氣泡水，清新爽口。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 140</span>
+              <button type="button" data-item="貓咪追泡泡" data-price="140" aria-label="加入貓咪追泡泡" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=peach-soda" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCIIJKRwnzKmJQTQwAj54V6RPi2GGM05lUAwsnF5BIlxkch6c3ZDl5_RxQfH2G7et4yMmgDq13jn8untwv01Ey8sw1FdWUUZhiQYRrZScKa60Ovz369IiQ74pmfTsZH0i1euUdn9h2J6gpHbvNGfM9u0zSc2HsnwORAuU-U5zuzUgMATeZ-1nErYBAuQrcDIAEnDzq5YWlAO_-1i_4ZFTzH3rMeYXYoXp5L--8pb7RouKKArnHLm_2_AgKOj0n0jQ" alt="粉紅肉球" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="cb393283201acf74===../../images/drink_strawberry_milk.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">粉紅肉球</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">大湖草莓手熬果醬拌入北海道鮮乳。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 150</span>
+              <button type="button" data-item="粉紅肉球" data-price="150" aria-label="加入粉紅肉球" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=strawberry-milk" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB82ys4kMQVJRoXNu_sWwYfFVu9aK2rl9MK7NhXgBD74uHZQvsrM4wExHYb13IU7Sn7Br-Nj9KGLoCGmNy2637m5-68un7fi1eqJysk68mih_gq-tGFvSf8evPdHflc_Jq0MqTAxJTQ57TKB7tXT7wJ6ocI1rLbNj9clLFrwOB9hgj2a9fvOuV14w-ynO4xweqLaGjQu8Aw1ZIqpLX2iGuDYVzBXBGGGDPAcRQqRWKJNSN16cS1eWdl9ek" alt="紫貓葡萄氣泡" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="9c7c7e0d5fe90203===../../images/drink_grape_soda.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">紫貓葡萄氣泡</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">巨峰葡萄果泥搭配沁涼氣泡水與鮮檸。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 140</span>
+              <button type="button" data-item="紫貓葡萄氣泡" data-price="140" aria-label="加入紫貓葡萄氣泡" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=grape-soda" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeg_2aADLC_o1k1HoVrR-afLhf7mi2fPt-RjeQ1-qmrgmpM06RcIOm7sSIfqZ7Xn8ZZV1_RiszMEt8eAU_aY3qxR_W7a5tdFefDLlTWYhiQ4XDlG7nYoxUhq1aueJhGAX8bjKBGMpOz7uW-0RZssW_LEg4UA2vCPyNhbbE4DRVI0eVe6rhi9FqdQmbnWTUaqPwn8BedrkSZxYy7xuAV6dylMAa-IbMzzBjTRC6H4L9N6DDnBd0xuxR3T3vjjtCRw" alt="橘貓芒果冰沙" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="be4348f49af5e379===../../images/drink_mango_smoothie.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">橘貓芒果冰沙</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">台灣愛文芒果現打冰沙，濃郁果香滿分。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 160</span>
+              <button type="button" data-item="橘貓芒果冰沙" data-price="160" aria-label="加入橘貓芒果冰沙" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=mango-smoothie" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Desserts Panel (Hidden by default) -->
+      <section data-panel="dessert" aria-labelledby="dessert-title" class="cat-panel hidden flex flex-col gap-gutter-sm">
+        <h2 id="dessert-title" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">手作甜點</h2>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAm0VdlIIadWF0a_ge7at1m4wkppcjjGXEkvx-5JNCeBULSzb0b1lHhVCFhwBOfduC9OZffWol7aO1nvo50hyljTDXf3LiOVu-90QpXSgY7o6N4BCw8InM4hr8vnzpACH7BswlC1XxPwsLjj6stqfmjD0RsbzzVxPyZiFE-k88cMZPHRZbRu5RBViIFDskoeb7JYpttc1CmyP6JmFyLixlMBYs8S94L5RoqYl4gf7Qa0TMk852bt6Niq4M" alt="焦糖布丁" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="31f50dc38d23bd25===../../images/dessert_pudding.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">焦糖布丁</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">日式昭和微苦焦糖，口感滑順綿密。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 100</span>
+              <button type="button" data-item="焦糖布丁" data-price="100" aria-label="加入焦糖布丁" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=pudding" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAe8QgD92BMyp9Nu62EB0QRtOrEacScxz6vBz0cWzPM4jnhQUSHpH6KUeBPuxoicKor5zRXXW8k7BenKRIPy-eXJSecO6beGe-uWP46ymj-I8MX6wyVrp7ezEmasJadu9rGUmb_m7HtasoBsM4ujPF4sCz6LIi95TzOFrjD_5CgnCRZwW9l28ubQKSu2gNIZZ6Uq-dTjnnPTFc_-qjM0iLzokVlj1G1BC9hPREcea3ZxQhuou_35EoRjL7Ka8frOoXERw" alt="草莓蛋糕" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="41950b37ace02730===../../images/dessert_strawberry_cake.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">草莓蛋糕</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">輕盈海綿蛋糕夾入新鮮草莓與生乳鮮奶油。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 160</span>
+              <button type="button" data-item="草莓蛋糕" data-price="160" aria-label="加入草莓蛋糕" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=strawberry-cake" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrADFJx_pCk4rnwDykObiN2Vqouba-u9E4IhWS0v-3e9-kVCz8TF3XiFQgEuvqmL3FFmeAu7w650_QLs0j8Dtn1oQ3oTi9-Anj4mvmy76MNm61_4Qxe1MqbZhTk_-5YjOsY-mHdogJyg1xRHDbDC_1wLYEagu6PuI6hs1-HZCeLoxI6CrLJUai2KEBtbFO1wHywZoATM-XrlFzitcQcrAHp53mG9rHWrP3g3kLVAQvCq3jzmaL7kRlhkyunGsfhM" alt="抹茶奶霜捲" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="36b832a2f369138f===../../images/dessert_matcha_roll.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">抹茶奶霜捲</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">濃厚宇治抹茶戚風捲入清爽十勝奶霜。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 140</span>
+              <button type="button" data-item="抹茶奶霜捲" data-price="140" aria-label="加入抹茶奶霜捲" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=matcha-roll" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA_f55PRvmtqlHC_BMJs2JDqrlAV0zVtsC2-n9qK1z2_vjQqNtvzg_mxwOAxh-ej_b_qMaPXoaOYnfPnujfkcJTfaWN1DAMosj7ljGwkXEM2e0VhKU9jPYNnmTOWBaoDqcNTMtrjHLeLS6F_DfUoamg9e_JrIGDE7Z4Pq1cV51MUP6Q0av4h5Pbn33aiNaFAW4E7rzFP33uJ0ATZYb2h_UhOV_dSLxAWbCigEXst46yoM-0kbeGJ5foGbTm" alt="經典提拉米蘇" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="dd413bcdf63d24e5===../../images/dessert_tiramisu.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">經典提拉米蘇</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">義式濃縮浸潤手指餅乾與馬斯卡彭起司。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 160</span>
+              <button type="button" data-item="經典提拉米蘇" data-price="160" aria-label="加入經典提拉米蘇" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=tiramisu" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBEw9ZDxgOL7n6O9QRKi2ORIdCDsWayb3t8UrxNN6cGsKhApqZgeiJsgAVmeuNCqYjG-SyqMnjhppkptwtSJVJF3dWkOnWqc528XGM5NFADCF98HOXvXDNSXEhI3xHwFFB6SoovvRokXSw6-jieOTi2BJnnlGetz1clNQklbzXCPFoUQ4x6mSSG7srT6KJlfV-8N8LLBkFJr5JOBHEOzXcvb9_chTdIWbcD7qpToTGDCpJSclZZ7m7seT0" alt="黑貓濃情布朗尼" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="9de41d980dc4ffed===../../images/dessert_brownie.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">黑貓濃情布朗尼</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">72% 比利時苦甜巧克力烘烤，點綴烤核桃。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 130</span>
+              <button type="button" data-item="黑貓濃情布朗尼" data-price="130" aria-label="加入黑貓濃情布朗尼" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=brownie" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2fhjGQaMLIA012fIbDIjRArGSI2raoqvDLAeOXDw98qMXo7B92m7DiRZ33iEXPYfq0iKRGkh-3nkQFbu02frv9xVgqktw6hnY-kOrBx3zA4PR4gJ-1aM7SxiPgQiwRcEv4PYWnTjpowphPwMRjpdEYeETMsOOx7lIYqg6bc7VwZoCxoQN-iv7Tpd6CPQC0atnhISVRpeQekIBC5rK6xJ5L_QGi1BJVJI9lA-GLXRaMwNAsIL3gi4hTgJ_0uo" alt="繽紛鮮果塔" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="314dedcc6228a3e2===../../images/dessert_fruit_tart.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">繽紛鮮果塔</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">酥脆杏仁塔皮填入香草卡士達與當季水果。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 150</span>
+              <button type="button" data-item="繽紛鮮果塔" data-price="150" aria-label="加入繽紛鮮果塔" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=fruit-tart" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Cat Treats & Toys Panel (Hidden by default) -->
+      <section data-panel="cats" aria-labelledby="cats-panel-title" class="cat-panel hidden flex flex-col gap-gutter-sm">
+        <h2 id="cats-panel-title" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">貓咪互動零食與玩具</h2>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcSgyXzLdxWKEEUP6_n2KR8vBcgu8b5BSMg6czS6inlCPtyjBGGdu46obi13ZRSlCjkXkibrjmDZB3tAVy6QHaZ9VqHk1ksVAy5JnaxqhmnfHb99owcEjWHBBkk1mLBGzHCF6-47EqJgSNkN2K4q-2JK97wLVT4xsWDsxcj8EGCZzkzluugiV2a5tfCe_ZhbOMeP5LZY2X4fsS8iVftW2hX58ax_HPNfYJ_iGSL-Sr8gpCBXHJUQd8wg" alt="肉泥體驗條" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="2c7d0fe0c9bfe361===../../images/cat_treat_churu.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">肉泥體驗條</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">鮪魚干貝無添加肉泥，店貓最愛的親密互動點心。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 60</span>
+              <button type="button" data-item="肉泥體驗條" data-price="60" aria-label="加入肉泥體驗條" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=cat-churu" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWGTKPYZypId7bD3EsfGV-fUPeTjZ7FunfbzbcWloY7u3zHjnSGiDrWibsBmgbu-puPbJxCBwhkGwFuRZCnkZdfimInQWOUXiFnu__WmGl_-A3WtlSXD5CtBIJWgPjmlPZTxYMmLHZDXQRAgRMoJZRNUN8CzYoutpCsPbxhlWnfAldQ2gajxkArzyLns6xfXX1kXZJ99wVtEAwMDkhkOJWy5oMbMwY73Lm3qW0kLUppwtSZeS4XQdA_YRkLcFny3PE" alt="凍乾雞肉丁" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="9ac01dbc580e40a0===../../images/cat_treat_freeze_dried.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">凍乾雞肉丁</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">100% 原肉低溫冷凍乾燥，可直接手餵或撒入碗中。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 80</span>
+              <button type="button" data-item="凍乾雞肉丁" data-price="80" aria-label="加入凍乾雞肉丁" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=cat-freeze-dried" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDgyA7C2jsFqK247dCYCLyVDJGkZhDZFVoxR5WWxC15crxohjoxB2jCBaCNua0OicAnVWMkFuQGrEjmhCHRKzSJU7ebvwMbFdG3f8KjO-PYdcHv8Ec95fYRC26YAepKU5wnf3SmsuXqpfXtYKxVtbj4rrF2iP8a9XxLvXx87UxXSzToNjYddjD_Ts4Je3P2yEa9JSSjfEAqypr6rDj4KNI6JncDWDZO73qtrM0QnK7oM8KHaZQ2f9-agw" alt="羽毛逗貓棒" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="a3fbe204ac40a037===../../images/cat_toy_teaser.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">羽毛逗貓棒</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">天然羽毛搭配小鈴鐺，輕鬆吸引好奇的店貓撲跳玩耍。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 120</span>
+              <button type="button" data-item="羽毛逗貓棒" data-price="120" aria-label="加入羽毛逗貓棒" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=cat-teaser" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDiKaX8djGiYnXC4cPAuPVOHt_o0fxpsP4xSJsmywEYuAk8lT2E0RCn720jdQ1u9cDD0HjkXQphc1_bw3kCRg7NBMRZp3_AlreY_YgVAqSNfJR9QWhzSPdMCjahEDVCZ90XXwlIsPHlVEOX9bUsfw2VR3r2Om0LjpsZrwzwNP6Ut_biqyQFQ8SY3zneaWV5A5m8g9xgp61mgdYk9UFpqKLVmHtHqcel0L6fZT3UgMNbXQ-bWC4uiiZv" alt="木天蓼魚玩偶" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="f3853ae7c53cdf45===../../images/cat_toy_catnip.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">木天蓼魚玩偶</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">手工縫製不織布小魚，內填貓草與木天蓼讓主子抱著踢。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 100</span>
+              <button type="button" data-item="木天蓼魚玩偶" data-price="100" aria-label="加入木天蓼魚玩偶" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=cat-nip-fish" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQGoM7jYeG8eTsHhRv7gSj1vpKcHcSjaxoPIfRjPJRI49rA8Ri_pM3rHHo6Z_8TMr-RrKQZw-yOVxBnlFBDBI-DYLTrFzAeGhVK5OucVDMjMk23JNe-8_d8uA0zjUir258Cry_cyMYtFqsBErWEH0oU--m0VxQnLO9mN4Isvxw5UhW06DvhaBvZHINUrAk9B2S3UyILNlOQrMKv-sFcifetyS2S-9WyNaE57qZ3X-2pP54WAKIKd8xrG3fit82" alt="天然貓草棒" class="w-16 h-16 rounded-sm object-contain shrink-0" data-stitch-original-src="94eb05d684ccddef===../../images/cat_toy_catnip_stick.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">天然貓草棒</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">天然木天蓼枝條裹上貓草葉，幫助潔牙又舒壓。</p>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="mr-auto font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 70</span>
+              <button type="button" data-item="天然貓草棒" data-price="70" aria-label="加入天然貓草棒" class="add-btn inline-flex items-center justify-center w-7 h-7 rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              </button>
+              <a href="../cat-cafe-app-item-detail/ItemDetail.html?item=cat-nip-stick" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-label-md">客製化</a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Floating Order Summary Bar (above bottom nav) -->
+    <div class="fixed bottom-16 left-0 right-0 z-20 px-gutter-lg pb-gutter-xs">
+      <div class="max-w-md mx-auto rounded-full bg-light-inverse-surface text-light-inverse-on-surface px-gutter-md py-gutter-xs flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-title-md text-light-primary-container" aria-hidden="true">shopping_bag</span>
+          <span id="order-summary" class="font-body text-label-md tabular-nums" data-design-text-token="label-md">已選 0 件 · NT$ 0</span>
+        </div>
+        <a href="../cat-cafe-app-checkout/Checkout.html" class="px-gutter-md py-gutter-xs rounded-full bg-pill-gold text-on-pill-gold font-body text-label-md">
+          <span data-design-text-token="label-md">前往結帳</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Shared Bottom Navigation -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 left-0 right-0 z-30 bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-md mx-auto grid grid-cols-4 py-gutter-xs px-gutter-sm">
+        <a href="../cat-cafe-app-home/HomeIntro.html" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">storefront</span>
+          <span class="font-body text-label-md" data-design-text-token="label-md">店內簡介</span>
+        </a>
+        <a href="../cat-cafe-app-cats/CatStories.html" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">pets</span>
+          <span class="font-body text-label-md" data-design-text-token="label-md">貓咪由來</span>
+        </a>
+        <a href="../cat-cafe-app-menu/OrderingMenu.html" aria-current="page" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_cafe</span>
+          <span class="font-body text-label-md" data-design-text-token="label-md">線上點餐</span>
+        </a>
+        <a href="../cat-cafe-app-rewards/MemberRewards.html" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">loyalty</span>
+          <span class="font-body text-label-md" data-design-text-token="label-md">會員集點</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <div id="menu-toast" role="status" aria-live="polite" class="hidden fixed top-gutter-lg left-1/2 -translate-x-1/2 z-50 px-gutter-md py-gutter-xs rounded-full bg-light-inverse-surface text-light-inverse-on-surface font-body text-body-md">
+    <span id="menu-toast-text" data-design-text-token="body-md"></span>
+  </div>
+
+  <!-- In-Page Item Customization Sheet (100% Reliable in Sandboxed Preview) -->
+  <div id="custom-modal" role="dialog" aria-modal="true" aria-labelledby="cm-name" class="hidden fixed inset-0 z-40 bg-light-surface overflow-y-auto">
+    <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-24">
+      <header class="px-gutter-lg pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant">
+        <button id="cm-close-btn" type="button" aria-label="返回菜單" class="inline-flex items-center gap-gutter-xs text-light-on-surface hover:text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+          <span class="font-headline text-title-md" data-design-text-token="title-md">餐品客製化</span>
+        </button>
+        <span id="cm-badge" class="px-gutter-md py-gutter-xs rounded-full bg-pill-gold text-on-pill-gold border border-light-outline font-body text-label-md" data-design-text-token="label-md">熱飲精選</span>
+      </header>
+
+      <main class="px-gutter-lg py-gutter-md flex flex-col gap-gutter-md flex-1">
+        <section class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col items-center text-center gap-gutter-xs">
+          <img id="cm-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBk9bAw9LELmRo0ZsY_a0PcJ9vzhbmpZITPhsO8uunwb4La_Bdkbrv5BHCSM_kpqT8522qFV24-DhWYV8PEXfeN0VFBHsHa-uoPS_06sci8Rw3oNj-89XUS5ATmmyH7bEmtDf3W4JOwIGwx1ybbfVCL05ADrZNhvkfQVTdioQ7qArTsDHnycD5XG9J0VJ0SMi54Jh3l0UUOpe7Rjt0o0xsBO39cWS38Y2tpYNNuOrsW_MOZf-njH97FAiBraPw" alt class="w-32 h-32 rounded-md object-contain" data-stitch-original-src="3cb28257674271f3===../../images/drink_vanilla_latte.jpg">
+          <h2 id="cm-name" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md"></h2>
+          <p id="cm-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md"></p>
+          <span id="cm-price" class="font-mono text-title-md text-light-on-surface tabular-nums pt-gutter-xs" data-design-text-token="title-md"></span>
+        </section>
+
+        <section class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <h3 id="cm-g1-title" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md"></h3>
+          <div class="grid grid-cols-3 gap-gutter-xs">
+            <button type="button" data-cm-group="g1" aria-pressed="true" class="cm-opt-btn py-gutter-xs rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface font-body text-label-md"></button>
+            <button type="button" data-cm-group="g1" aria-pressed="false" class="cm-opt-btn py-gutter-xs rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant font-body text-label-md"></button>
+            <button type="button" data-cm-group="g1" aria-pressed="false" class="cm-opt-btn py-gutter-xs rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant font-body text-label-md"></button>
+          </div>
+        </section>
+
+        <section class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <h3 id="cm-g2-title" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md"></h3>
+          <div class="grid grid-cols-3 gap-gutter-xs">
+            <button type="button" data-cm-group="g2" aria-pressed="true" class="cm-opt-btn py-gutter-xs rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface font-body text-label-md"></button>
+            <button type="button" data-cm-group="g2" aria-pressed="false" class="cm-opt-btn py-gutter-xs rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant font-body text-label-md"></button>
+            <button type="button" data-cm-group="g2" aria-pressed="false" class="cm-opt-btn py-gutter-xs rounded-full bg-light-surface text-light-on-surface border border-light-outline-variant font-body text-label-md"></button>
+          </div>
+        </section>
+
+        <section class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">加購項目</h3>
+          <label class="flex items-center justify-between gap-gutter-sm cursor-pointer">
+            <span class="flex items-center gap-gutter-xs">
+              <input id="cm-a1-chk" type="checkbox" data-addon-price="20" class="cm-addon-chk rounded text-light-primary border-light-outline focus:ring-light-primary">
+              <span id="cm-a1-name" class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md"></span>
+            </span>
+            <span id="cm-a1-price" class="font-mono text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md"></span>
+          </label>
+          <label class="flex items-center justify-between gap-gutter-sm cursor-pointer">
+            <span class="flex items-center gap-gutter-xs">
+              <input id="cm-a2-chk" type="checkbox" data-addon-price="50" class="cm-addon-chk rounded text-light-primary border-light-outline focus:ring-light-primary">
+              <span id="cm-a2-name" class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md"></span>
+            </span>
+            <span id="cm-a2-price" class="font-mono text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md"></span>
+          </label>
+        </section>
+      </main>
+
+      <div class="fixed bottom-0 left-0 right-0 z-50 bg-light-surface border-t border-light-outline-variant p-gutter-md">
+        <div class="max-w-md mx-auto flex items-center gap-gutter-sm">
+          <div class="flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant">
+            <button id="cm-qty-dec" type="button" aria-label="減少數量" class="w-7 h-7 rounded-full bg-light-surface border border-light-outline font-mono">-</button>
+            <span id="cm-qty-val" class="w-6 text-center font-mono text-body-md tabular-nums" data-design-text-token="body-md">1</span>
+            <button id="cm-qty-inc" type="button" aria-label="增加數量" class="w-7 h-7 rounded-full bg-pill-gold border border-light-on-surface font-mono">+</button>
+          </div>
+          <button id="cm-add-btn" type="button" class="flex-1 inline-flex items-center justify-center py-gutter-sm px-gutter-md rounded-full bg-pill-gold text-on-pill-gold border border-light-on-surface font-body text-label-lg">
+            <span id="cm-add-label" class="tabular-nums" data-design-text-token="label-lg">加入訂單 · NT$ 160</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="3cb28257674271f3===../../images/drink_vanilla_latte.jpg|||104e173142facf3c===../../images/drink_cocoa_cat.jpg|||b0a2f358942ddb2e===../../images/drink_matcha_latte.jpg|||5d3b44cb5ea04b1d===../../images/drink_brown_sugar_latte.jpg|||4f0e69cb7d36d6f4===../../images/drink_honey_tea.jpg|||1dbbdd64c88211c3===../../images/drink_caramel_latte.jpg|||4428f965dd87d415===../../images/drink_iced_americano.jpg|||01d2073b48ad6306===../../images/drink_boba_milk_tea.jpg|||a689fc458021b83a===../../images/drink_peach_soda.jpg|||cb393283201acf74===../../images/drink_strawberry_milk.jpg|||9c7c7e0d5fe90203===../../images/drink_grape_soda.jpg|||be4348f49af5e379===../../images/drink_mango_smoothie.jpg|||31f50dc38d23bd25===../../images/dessert_pudding.jpg|||41950b37ace02730===../../images/dessert_strawberry_cake.jpg|||36b832a2f369138f===../../images/dessert_matcha_roll.jpg|||dd413bcdf63d24e5===../../images/dessert_tiramisu.jpg|||9de41d980dc4ffed===../../images/dessert_brownie.jpg|||314dedcc6228a3e2===../../images/dessert_fruit_tart.jpg|||2c7d0fe0c9bfe361===../../images/cat_treat_churu.jpg|||9ac01dbc580e40a0===../../images/cat_treat_freeze_dried.jpg|||a3fbe204ac40a037===../../images/cat_toy_teaser.jpg|||f3853ae7c53cdf45===../../images/cat_toy_catnip.jpg|||94eb05d684ccddef===../../images/cat_toy_catnip_stick.jpg">
+    (function () {
+      var tabs = document.querySelectorAll('.cat-tab');
+      var panels = document.querySelectorAll('.cat-panel');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var target = tab.getAttribute('data-cat');
+          tabs.forEach(function (t) {
+            var active = t === tab;
+            t.setAttribute('aria-pressed', String(active));
+            t.classList.toggle('bg-pill-gold', active);
+            t.classList.toggle('text-on-pill-gold', active);
+            t.classList.toggle('border-light-on-surface', active);
+            t.classList.toggle('bg-light-surface-container-low', !active);
+            t.classList.toggle('border-light-outline-variant', !active);
+          });
+          panels.forEach(function (p) {
+            p.classList.toggle('hidden', p.getAttribute('data-panel') !== target);
+          });
+        });
+      });
+
+      var qty = 0, total = 0;
+      var summary = document.getElementById('order-summary');
+      var toast = document.getElementById('menu-toast');
+      var toastTimer;
+      function showToast(msg) {
+        document.getElementById('menu-toast-text').textContent = msg;
+        toast.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toast.classList.add('hidden'); }, 1800);
+      }
+      document.querySelectorAll('.add-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          qty += 1;
+          total += Number(btn.getAttribute('data-price'));
+          summary.textContent = '已選 ' + qty + ' 件 · NT$ ' + total;
+          showToast('已加入「' + btn.getAttribute('data-item') + '」');
+        });
+      });
+
+      var catalog = {
+        'vanilla-latte': { name: '睡喵香草拿鐵', price: 160, cat: '熱飲精選', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBk9bAw9LELmRo0ZsY_a0PcJ9vzhbmpZITPhsO8uunwb4La_Bdkbrv5BHCSM_kpqT8522qFV24-DhWYV8PEXfeN0VFBHsHa-uoPS_06sci8Rw3oNj-89XUS5ATmmyH7bEmtDf3W4JOwIGwx1ybbfVCL05ADrZNhvkfQVTdioQ7qArTsDHnycD5XG9J0VJ0SMi54Jh3l0UUOpe7Rjt0o0xsBO39cWS38Y2tpYNNuOrsW_MOZf-njH97FAiBraPw', desc: '天然馬達加斯加香草莢搭配綿密奶泡與中焙濃縮。', g1Title: '甜度選擇', g1: ['正常甜', '微糖', '無糖'], g2Title: '溫度選擇', g2: ['熱飲', '微溫', '去冰'], a1: ['更換植物燕麥奶', 20], a2: ['加購貓咪肉泥體驗', 50] },
+        'cocoa-cat': { name: '熱可可喵拿鐵', price: 150, cat: '熱飲精選', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCOx0W6QLt-F6HvXS8OrvmteWsSLRV7OMEU6q6rJWDAqqemV4TsSNh45215xKmBpRN0QHNMV6OPQyY6Gw1BwKSx7c-595z5f78Hut5TWxL4c5HxhCpzCTV7EjjC6dSYu9MLB-72TNeOOQ0ZHulMvl7gDlov3fEsq-Ob8arI_348bs1z7yDJfFNvollNbPbDEGjkAKT2pBgHqG37FDIOU8_Tv4lgdVHPXZ2VuxdhtsK3ka3dJBiGrdRHArk', desc: '70% 法式濃醇可可搭配立體貓咪拉花，溫潤香甜無負擔。', g1Title: '可可甜度', g1: ['標準濃醇', '微甜', '大人苦甜'], g2Title: '溫度選擇', g2: ['熱飲', '微溫', '去冰'], a1: ['更換植物燕麥奶', 20], a2: ['加購烤棉花糖', 20] },
+        'matcha-latte': { name: '貓掌抹茶歐蕾', price: 160, cat: '熱飲精選', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDLPCWRBg0caMkk_F4fzXPzAFKTrOlONs4oIqXYaUx1511nfhC2vR1EK0IoSL026SD9tYvuMSKIGTT0177zJ2uYCMtdxbiwCPXwcknhMlL7lB-XdM_0FlFm4vpiKyK60vzANhr_h6FYKaiEQJEiLizaQEmtUwnKFbTvs56Tesq7lQXUtUOtx7bA8_ifuX_3psLy1ThQYXfIXebPHP_eUg2Wz6cySM0IMBcpCIoUZTBd0t4e34XggYZCpOJ2J2Y', desc: '京都宇治抹茶粉手刷現打，融入醇厚鮮乳，茶韻甘醇。', g1Title: '甜度選擇', g1: ['正常甜', '微糖', '無糖純茶'], g2Title: '溫度選擇', g2: ['熱飲', '微溫', '去冰'], a1: ['更換植物燕麥奶', 20], a2: ['升級雙倍濃抹茶', 25] },
+        'brown-sugar-latte': { name: '小黑貓糖拿鐵', price: 150, cat: '熱飲精選', img: 'https://lh3.googleusercontent.com/aida/ALJJyrA1WeT4FmWc5EIwjQr6xILQzR4yHloMs5vZH9rnZKpfx1zjG7xs47hCdRApQcUwg-xHOeAvdaSjkdMvGPqD75TrkOQD4C6nTzv6dwRqbAzcQVHj5RjJHsE86j3mxKizLK-cpzzvFSYp4U4BVVh_2K9Qq3zkJGBxdHUP30Dl-OGgO-DeNcFiBpECjp5hmc-Lxo-8ku5UQ5rTHmyEB-nws1aCIHwXbE4T_5D3FZn16XnlnU_DANdADk_79hQ5frZnNXgcwA', desc: '沖繩黑糖慢熬炙燒奶霜，焦香濃郁不膩口。', g1Title: '黑糖甜度', g1: ['正常黑糖', '減糖', '炙燒脆糖'], g2Title: '溫度選擇', g2: ['熱飲', '微溫', '少冰'], a1: ['更換植物燕麥奶', 20], a2: ['加購黑糖珍珠', 15] },
+        'honey-tea': { name: '咪曬陽蜂蜜茶', price: 130, cat: '熱飲精選', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBIv-Kh4ewCE0TKpKqzQ5_c8Lar3gQIN4C3T8xDgYPV65Wn1JbKfazYP_y9GS5aOpsYYlvPFnegpxfO23qG-aV8lUaLp384iBtD-lIBC9kWBzo-SyexmUvK__nG0Y3wUQuMwDRtey_EXNSWzzhAJw9rVQ52huZhnHmK-r2jGXtYP_T9q6Cx0l9oyiL8AOPlh9CotUYTK7ULVFafKcZsDD7ybw6Srym-HhUd3xDVr-f6V-_WKwNPNd-ANA', desc: '無咖啡因花果基底，搭配台灣龍眼蜜與新鮮檸檬片。', g1Title: '蜂蜜甜度', g1: ['正常蜜', '微蜜', '無糖花果'], g2Title: '溫度選擇', g2: ['熱飲', '微溫', '去冰'], a1: ['加購新鮮檸檬片', 10], a2: ['加購貓咪肉泥體驗', 50] },
+        'caramel-latte': { name: '焦糖貓爪拿鐵', price: 160, cat: '熱飲精選', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCW51OTZVJS1ryD3DfNMKIqlQSH2d_4VUFlIMlDJNNOTEfuRism7-CeorOgpZyAAJxnttCljI2zkFG-dV7RBeQyO9jO0PoX0vXG6TaRvny2qL_KC0yWQAyCPCh9zTomtpvUBe3uq1ZvizfExVbzqC899Da2JICC-4967ZcYV_aefikVyrsOD0SHvwbmiE4YrMYpfwjIuEm57ofYHyhWb_FIMGjavY73ZutM6iRFTQi9Q4Rx55GAgc9Fk6QlRPho', desc: '海鹽焦糖醬融入雙份濃縮與綿密奶泡，附可愛貓爪拉花。', g1Title: '焦糖甜度', g1: ['正常甜', '微糖', '海鹽減甜'], g2Title: '溫度選擇', g2: ['熱飲', '微溫', '少冰'], a1: ['更換植物燕麥奶', 20], a2: ['加購一份濃縮', 25] },
+        'iced-americano': { name: '黑貓騎士', price: 130, cat: '沁涼冷飲', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBYMdHzzVqRt6HDB9BiOQEYVv74zbIUsnnq4CzMGxoVjYPgT9gEBwX8qFH4OY6QgiouX7Nb9H47Hs2B6UFzMpdQhtg7VRV5k47yXEp2wkJqF4BSRKJvAdcMosMuJmwbMiwZfpiRVvILaNib9ezZCZP5iGI0BgGJ2Fvr0vT08EkWhHmBTcv4wimLcUG7Oywqqy4E3-6g2ZEnjG5ceHJmIidZ-8QbFlYlWxAs8sXy8-wS-F3GRalzvYxDXUcHeb-J9A', desc: '衣索比亞單品冰美式，帶清爽柑橘與莓果尾韻。', g1Title: '焙度與濃度', g1: ['標準中焙', '加濃雙份', '清爽水洗'], g2Title: '冰塊選擇', g2: ['正常冰', '少冰', '去冰'], a1: ['加購新鮮檸檬片', 10], a2: ['加購貓咪肉泥體驗', 50] },
+        'boba-milk-tea': { name: '小貓踩奶奶茶', price: 150, cat: '沁涼冷飲', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAVwg7zwwQBzDP9jYlgnnM0WCNpa-W0CW42on_4vJwgmUdInPCMyUh48HBR9z7AdaWydFYuz5VpsKhC1DBb43xLzpLqYYgaCSXxi87mFrGtl9UTWEHE4cI-uS7cPkGSimCQaiahlmur-8FjouwQzST-H3zAGRL_BjXZJoynaH47vNKARpXFiZEGjiFB-6J8ib1MlkiEAT962LpfCiXPB-AndnxcVRRVHTYEC4bVrp4uJq7dfvWZhdm5lOi6QnJq', desc: '阿薩姆鮮奶茶加入每日現煮黑糖珍珠，Q 彈有嚼勁。', g1Title: '甜度選擇', g1: ['正常甜', '半糖', '微糖'], g2Title: '冰塊選擇', g2: ['正常冰', '少冰', '去冰'], a1: ['加倍黑糖珍珠', 15], a2: ['更換植物燕麥奶', 20] },
+        'peach-soda': { name: '貓咪追泡泡', price: 140, cat: '沁涼冷飲', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAw7xYGP7p2qa42PkSWLFR8-bQ78kJwAvkaybenJnTPXpq9ywDlCLkVDAdn5KSb4w732x4cKZt7zuBmvoaj9802PHpduqlYyVy6O6xgN1txxPY04xYVhMoIeV9AM7_GVwrdqkgG2aJuTjl--b11_fEFfMYlhTfV8od1wkUcHeoeFSV8dxzWlshWOy2dbl4Qd4dybn_uqRwphYrlzY6QMfR5WPihC3EReOI5J12XF6Ow5xKgODdO_UvkrTg', desc: '白桃果露與綿密氣泡水，搭配微酸果肉清新爽口。', g1Title: '甜度選擇', g1: ['正常甜', '微糖', '無糖氣泡'], g2Title: '冰塊選擇', g2: ['正常冰', '少冰', '去冰'], a1: ['加購爽脆椰果', 15], a2: ['加購白桃果丁', 25] },
+        'strawberry-milk': { name: '粉紅肉球', price: 150, cat: '沁涼冷飲', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCIIJKRwnzKmJQTQwAj54V6RPi2GGM05lUAwsnF5BIlxkch6c3ZDl5_RxQfH2G7et4yMmgDq13jn8untwv01Ey8sw1FdWUUZhiQYRrZScKa60Ovz369IiQ74pmfTsZH0i1euUdn9h2J6gpHbvNGfM9u0zSc2HsnwORAuU-U5zuzUgMATeZ-1nErYBAuQrcDIAEnDzq5YWlAO_-1i_4ZFTzH3rMeYXYoXp5L--8pb7RouKKArnHLm_2_AgKOj0n0jQ', desc: '大湖草莓手熬果醬拌入北海道鮮乳，香甜柔滑。', g1Title: '草莓甜度', g1: ['正常甜', '微糖', '雙倍果醬'], g2Title: '冰塊選擇', g2: ['少冰', '去冰', '常溫鮮乳'], a1: ['加購黑糖珍珠', 15], a2: ['更換植物燕麥奶', 20] },
+        'grape-soda': { name: '紫貓葡萄氣泡', price: 140, cat: '沁涼冷飲', img: 'https://lh3.googleusercontent.com/aida/ALJJyrB82ys4kMQVJRoXNu_sWwYfFVu9aK2rl9MK7NhXgBD74uHZQvsrM4wExHYb13IU7Sn7Br-Nj9KGLoCGmNy2637m5-68un7fi1eqJysk68mih_gq-tGFvSf8evPdHflc_Jq0MqTAxJTQ57TKB7tXT7wJ6ocI1rLbNj9clLFrwOB9hgj2a9fvOuV14w-ynO4xweqLaGjQu8Aw1ZIqpLX2iGuDYVzBXBGGGDPAcRQqRWKJNSN16cS1eWdl9ek', desc: '巨峰葡萄果泥搭配沁涼氣泡水與微酸檸檬片，清爽解膩。', g1Title: '甜度選擇', g1: ['正常甜', '微糖', '多檸檬酸'], g2Title: '冰塊選擇', g2: ['正常冰', '少冰', '去冰'], a1: ['加購爽脆椰果', 15], a2: ['加購貓咪肉泥體驗', 50] },
+        'mango-smoothie': { name: '橘貓芒果冰沙', price: 160, cat: '沁涼冷飲', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAeg_2aADLC_o1k1HoVrR-afLhf7mi2fPt-RjeQ1-qmrgmpM06RcIOm7sSIfqZ7Xn8ZZV1_RiszMEt8eAU_aY3qxR_W7a5tdFefDLlTWYhiQ4XDlG7nYoxUhq1aueJhGAX8bjKBGMpOz7uW-0RZssW_LEg4UA2vCPyNhbbE4DRVI0eVe6rhi9FqdQmbnWTUaqPwn8BedrkSZxYy7xuAV6dylMAa-IbMzzBjTRC6H4L9N6DDnBd0xuxR3T3vjjtCRw', desc: '台灣愛文芒果現打冰沙，濃郁果香就像橘貓般熱情滿分。', g1Title: '果泥甜度', g1: ['原味鮮甜', '微酸解膩', '濃郁加厚'], g2Title: '冰沙口感', g2: ['標準碎冰', '綿密奶昔', '少冰多果'], a1: ['加購新鮮芒果丁', 25], a2: ['加購香草冰淇淋', 30] },
+        'pudding': { name: '焦糖布丁', price: 100, cat: '手作甜點', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAm0VdlIIadWF0a_ge7at1m4wkppcjjGXEkvx-5JNCeBULSzb0b1lHhVCFhwBOfduC9OZffWol7aO1nvo50hyljTDXf3LiOVu-90QpXSgY7o6N4BCw8InM4hr8vnzpACH7BswlC1XxPwsLjj6stqfmjD0RsbzzVxPyZiFE-k88cMZPHRZbRu5RBViIFDskoeb7JYpttc1CmyP6JmFyLixlMBYs8S94L5RoqYl4gf7Qa0TMk852bt6Niq4M', desc: '日式昭和微苦焦糖，使用放牧雞蛋與香草莢，口感滑順綿密。', g1Title: '焦糖風味', g1: ['微苦昭和', '標準焦糖', '焦糖另附'], g2Title: '享用方式', g2: ['內用瓷盤', '外帶盒裝', '附冰湯匙'], a1: ['加購生乳鮮奶油', 15], a2: ['加購香草冰淇淋', 30] },
+        'strawberry-cake': { name: '草莓蛋糕', price: 160, cat: '手作甜點', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAe8QgD92BMyp9Nu62EB0QRtOrEacScxz6vBz0cWzPM4jnhQUSHpH6KUeBPuxoicKor5zRXXW8k7BenKRIPy-eXJSecO6beGe-uWP46ymj-I8MX6wyVrp7ezEmasJadu9rGUmb_m7HtasoBsM4ujPF4sCz6LIi95TzOFrjD_5CgnCRZwW9l28ubQKSu2gNIZZ6Uq-dTjnnPTFc_-qjM0iLzokVlj1G1BC9hPREcea3ZxQhuou_35EoRjL7Ka8frOoXERw', desc: '輕盈海綿蛋糕夾入新鮮大湖草莓與北海道生乳鮮奶油。', g1Title: '鮮奶油比例', g1: ['標準比例', '少鮮奶油', '加厚果醬'], g2Title: '切分與包裝', g2: ['完整一份', '協助切分', '外帶盒裝'], a1: ['加購香草冰淇淋', 30], a2: ['加購貓咪餅乾', 20] },
+        'matcha-roll': { name: '抹茶奶霜捲', price: 140, cat: '手作甜點', img: 'https://lh3.googleusercontent.com/aida/ALJJyrADFJx_pCk4rnwDykObiN2Vqouba-u9E4IhWS0v-3e9-kVCz8TF3XiFQgEuvqmL3FFmeAu7w650_QLs0j8Dtn1oQ3oTi9-Anj4mvmy76MNm61_4Qxe1MqbZhTk_-5YjOsY-mHdogJyg1xRHDbDC_1wLYEagu6PuI6hs1-HZCeLoxI6CrLJUai2KEBtbFO1wHywZoATM-XrlFzitcQcrAHp53mG9rHWrP3g3kLVAQvCq3jzmaL7kRlhkyunGsfhM', desc: '濃厚宇治抹茶戚風蛋糕捲入清爽十勝奶霜。', g1Title: '抹茶灑粉', g1: ['標準微苦', '雙倍濃抹', '不另灑粉'], g2Title: '切分與包裝', g2: ['完整一份', '協助切分', '外帶盒裝'], a1: ['加購蜜紅豆泥', 20], a2: ['加購香草冰淇淋', 30] },
+        'tiramisu': { name: '經典提拉米蘇', price: 160, cat: '手作甜點', img: 'https://lh3.googleusercontent.com/aida/ALJJyrA_f55PRvmtqlHC_BMJs2JDqrlAV0zVtsC2-n9qK1z2_vjQqNtvzg_mxwOAxh-ej_b_qMaPXoaOYnfPnujfkcJTfaWN1DAMosj7ljGwkXEM2e0VhKU9jPYNnmTOWBaoDqcNTMtrjHLeLS6F_DfUoamg9e_JrIGDE7Z4Pq1cV51MUP6Q0av4h5Pbn33aiNaFAW4E7rzFP33uJ0ATZYb2h_UhOV_dSLxAWbCigEXst46yoM-0kbeGJ5foGbTm', desc: '義式濃縮咖啡浸潤手指餅乾與馬斯卡彭起司，灑上無糖可可粉。', g1Title: '風味選擇', g1: ['經典微醺', '無酒精版', '可可加倍'], g2Title: '享用方式', g2: ['內用瓷盤', '協助切分', '外帶盒裝'], a1: ['加購香草冰淇淋', 30], a2: ['加購貓咪肉泥體驗', 50] },
+        'brownie': { name: '黑貓濃情布朗尼', price: 130, cat: '手作甜點', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBEw9ZDxgOL7n6O9QRKi2ORIdCDsWayb3t8UrxNN6cGsKhApqZgeiJsgAVmeuNCqYjG-SyqMnjhppkptwtSJVJF3dWkOnWqc528XGM5NFADCF98HOXvXDNSXEhI3xHwFFB6SoovvRokXSw6-jieOTi2BJnnlGetz1clNQklbzXCPFoUQ4x6mSSG7srT6KJlfV-8N8LLBkFJr5JOBHEOzXcvb9_chTdIWbcD7qpToTGDCpJSclZZ7m7seT0', desc: '72% 比利時苦甜巧克力烘烤，外酥內潤並點綴烤核桃。', g1Title: '烘烤溫度', g1: ['回烤溫熱', '常溫享用', '冰涼扎實'], g2Title: '切分與包裝', g2: ['完整一塊', '切分四小塊', '外帶盒裝'], a1: ['加購香草冰淇淋', 30], a2: ['加購烤核桃碎', 20] },
+        'fruit-tart': { name: '繽紛鮮果塔', price: 150, cat: '手作甜點', img: 'https://lh3.googleusercontent.com/aida/ALJJyrD2fhjGQaMLIA012fIbDIjRArGSI2raoqvDLAeOXDw98qMXo7B92m7DiRZ33iEXPYfq0iKRGkh-3nkQFbu02frv9xVgqktw6hnY-kOrBx3zA4PR4gJ-1aM7SxiPgQiwRcEv4PYWnTjpowphPwMRjpdEYeETMsOOx7lIYqg6bc7VwZoCxoQN-iv7Tpd6CPQC0atnhISVRpeQekIBC5rK6xJ5L_QGi1BJVJI9lA-GLXRaMwNAsIL3gi4hTgJ_0uo', desc: '酥脆杏仁塔皮填入香草卡士達，鋪滿當季新鮮綜合水果。', g1Title: '卡士達甜度', g1: ['標準香草', '微甜清爽', '多淋果膠'], g2Title: '切分與包裝', g2: ['完整一顆', '協助切半', '外帶盒裝'], a1: ['加購香草冰淇淋', 30], a2: ['加購貓咪餅乾', 20] },
+        'cat-churu': { name: '肉泥體驗條', price: 60, cat: '貓咪互動', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCcSgyXzLdxWKEEUP6_n2KR8vBcgu8b5BSMg6czS6inlCPtyjBGGdu46obi13ZRSlCjkXkibrjmDZB3tAVy6QHaZ9VqHk1ksVAy5JnaxqhmnfHb99owcEjWHBBkk1mLBGzHCF6-47EqJgSNkN2K4q-2JK97wLVT4xsWDsxcj8EGCZzkzluugiV2a5tfCe_ZhbOMeP5LZY2X4fsS8iVftW2hX58ax_HPNfYJ_iGSL-Sr8gpCBXHJUQd8wg', desc: '鮪魚干貝無添加肉泥，店貓最愛的親密互動點心。', g1Title: '互動對象偏好', g1: ['咪咪／橘子', '花花／雪球', '店員推薦'], g2Title: '餵食方式', g2: ['內用親手餵', '店員陪同餵', '附小木匙'], a1: ['加購肉泥 1 條', 50], a2: ['加購拍立得合照', 60] },
+        'cat-freeze-dried': { name: '凍乾雞肉丁', price: 80, cat: '貓咪互動', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBWGTKPYZypId7bD3EsfGV-fUPeTjZ7FunfbzbcWloY7u3zHjnSGiDrWibsBmgbu-puPbJxCBwhkGwFuRZCnkZdfimInQWOUXiFnu__WmGl_-A3WtlSXD5CtBIJWgPjmlPZTxYMmLHZDXQRAgRMoJZRNUN8CzYoutpCsPbxhlWnfAldQ2gajxkArzyLns6xfXX1kXZJ99wVtEAwMDkhkOJWy5oMbMwY73Lm3qW0kLUppwtSZeS4XQdA_YRkLcFny3PE', desc: '100% 原肉低溫冷凍乾燥，可直接手餵或撒入碗中。', g1Title: '口味選擇', g1: ['原味雞胸肉', '鮮鮭魚塊', '綜合雙拼'], g2Title: '餵食方式', g2: ['內用木碗裝', '手餵小包裝', '外帶密封袋'], a1: ['加購肉泥 1 條', 50], a2: ['加購拍立得合照', 60] },
+        'cat-teaser': { name: '羽毛逗貓棒', price: 120, cat: '貓咪互動', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDgyA7C2jsFqK247dCYCLyVDJGkZhDZFVoxR5WWxC15crxohjoxB2jCBaCNua0OicAnVWMkFuQGrEjmhCHRKzSJU7ebvwMbFdG3f8KjO-PYdcHv8Ec95fYRC26YAepKU5wnf3SmsuXqpfXtYKxVtbj4rrF2iP8a9XxLvXx87UxXSzToNjYddjD_Ts4Je3P2yEa9JSSjfEAqypr6rDj4KNI6JncDWDZO73qtrM0QnK7oM8KHaZQ2f9-agw', desc: '天然羽毛搭配小鈴鐺，輕鬆吸引好奇的店貓撲跳玩耍。', g1Title: '羽毛款式', g1: ['原木彩羽', '焦糖粉羽', '鼠尾草綠'], g2Title: '使用方式', g2: ['內用帶回家', '店內消毒借用', '禮盒包裝'], a1: ['加購木天蓼粉', 20], a2: ['加購肉泥 1 條', 50] },
+        'cat-nip-fish': { name: '木天蓼魚玩偶', price: 100, cat: '貓咪互動', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDiKaX8djGiYnXC4cPAuPVOHt_o0fxpsP4xSJsmywEYuAk8lT2E0RCn720jdQ1u9cDD0HjkXQphc1_bw3kCRg7NBMRZp3_AlreY_YgVAqSNfJR9QWhzSPdMCjahEDVCZ90XXwlIsPHlVEOX9bUsfw2VR3r2Om0LjpsZrwzwNP6Ut_biqyQFQ8SY3zneaWV5A5m8g9xgp61mgdYk9UFpqKLVmHtHqcel0L6fZT3UgMNbXQ-bWC4uiiZv', desc: '手工縫製不織布小魚，內填貓草與木天蓼讓主子抱著踢。', g1Title: '小魚顏色', g1: ['奶油黃魚', '焦糖橘魚', '芝麻灰魚'], g2Title: '使用方式', g2: ['內用玩後帶回', '全新外帶', '禮盒包裝'], a1: ['加購木天蓼粉', 20], a2: ['加購肉泥 1 條', 50] },
+        'cat-nip-stick': { name: '天然貓草棒', price: 70, cat: '貓咪互動', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCQGoM7jYeG8eTsHhRv7gSj1vpKcHcSjaxoPIfRjPJRI49rA8Ri_pM3rHHo6Z_8TMr-RrKQZw-yOVxBnlFBDBI-DYLTrFzAeGhVK5OucVDMjMk23JNe-8_d8uA0zjUir258Cry_cyMYtFqsBErWEH0oU--m0VxQnLO9mN4Isvxw5UhW06DvhaBvZHINUrAk9B2S3UyILNlOQrMKv-sFcifetyS2S-9WyNaE57qZ3X-2pP54WAKIKd8xrG3fit82', desc: '天然木天蓼枝條裹上貓草葉，幫助潔牙又舒壓。', g1Title: '規格選擇', g1: ['單支體驗', '兩支優惠組', '粗枝耐咬版'], g2Title: '使用方式', g2: ['內用親手遞給貓', '全新外帶', '禮盒包裝'], a1: ['加購木天蓼粉', 20], a2: ['加購肉泥 1 條', 50] }
+      };
+
+      var modal = document.getElementById('custom-modal');
+      var cmBase = 160, cmQty = 1, cmAddon = 0, cmItemName = '';
+
+      function updateCmTotal() {
+        document.getElementById('cm-qty-val').textContent = String(cmQty);
+        document.getElementById('cm-add-label').textContent = '加入訂單 · NT$ ' + ((cmBase + cmAddon) * cmQty);
+      }
+
+      function openCustomModal(key) {
+        var item = catalog[key] || catalog['vanilla-latte'];
+        cmItemName = item.name;
+        cmBase = item.price;
+        cmQty = 1;
+        cmAddon = 0;
+
+        document.getElementById('cm-badge').textContent = item.cat;
+        var imgEl = document.getElementById('cm-img');
+        imgEl.src = item.img;
+        imgEl.alt = item.name;
+        document.getElementById('cm-name').textContent = item.name;
+        document.getElementById('cm-desc').textContent = item.desc;
+        document.getElementById('cm-price').textContent = '單價 NT$ ' + item.price;
+
+        document.getElementById('cm-g1-title').textContent = item.g1Title;
+        document.querySelectorAll('.cm-opt-btn[data-cm-group="g1"]').forEach(function (b, idx) {
+          b.textContent = item.g1[idx];
+          var active = idx === 0;
+          b.setAttribute('aria-pressed', String(active));
+          b.classList.toggle('bg-pill-gold', active);
+          b.classList.toggle('text-on-pill-gold', active);
+          b.classList.toggle('border-light-on-surface', active);
+          b.classList.toggle('bg-light-surface', !active);
+          b.classList.toggle('border-light-outline-variant', !active);
+        });
+
+        document.getElementById('cm-g2-title').textContent = item.g2Title;
+        document.querySelectorAll('.cm-opt-btn[data-cm-group="g2"]').forEach(function (b, idx) {
+          b.textContent = item.g2[idx];
+          var active = idx === 0;
+          b.setAttribute('aria-pressed', String(active));
+          b.classList.toggle('bg-pill-gold', active);
+          b.classList.toggle('text-on-pill-gold', active);
+          b.classList.toggle('border-light-on-surface', active);
+          b.classList.toggle('bg-light-surface', !active);
+          b.classList.toggle('border-light-outline-variant', !active);
+        });
+
+        var c1 = document.getElementById('cm-a1-chk');
+        var c2 = document.getElementById('cm-a2-chk');
+        c1.checked = false;
+        c2.checked = false;
+        c1.setAttribute('data-addon-price', String(item.a1[1]));
+        c2.setAttribute('data-addon-price', String(item.a2[1]));
+        document.getElementById('cm-a1-name').textContent = item.a1[0];
+        document.getElementById('cm-a1-price').textContent = '+NT$ ' + item.a1[1];
+        document.getElementById('cm-a2-name').textContent = item.a2[0];
+        document.getElementById('cm-a2-price').textContent = '+NT$ ' + item.a2[1];
+
+        updateCmTotal();
+        modal.classList.remove('hidden');
+      }
+
+      document.querySelectorAll('a[href*="ItemDetail.html"]').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          var href = link.getAttribute('href') || '';
+          var parts = href.split('?item=');
+          var itemKey = parts[1] || 'vanilla-latte';
+          openCustomModal(itemKey);
+        });
+      });
+
+      document.getElementById('cm-close-btn').addEventListener('click', function () {
+        modal.classList.add('hidden');
+      });
+
+      document.querySelectorAll('.cm-opt-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var g = btn.getAttribute('data-cm-group');
+          document.querySelectorAll('.cm-opt-btn[data-cm-group="' + g + '"]').forEach(function (b) {
+            var active = b === btn;
+            b.setAttribute('aria-pressed', String(active));
+            b.classList.toggle('bg-pill-gold', active);
+            b.classList.toggle('text-on-pill-gold', active);
+            b.classList.toggle('border-light-on-surface', active);
+            b.classList.toggle('bg-light-surface', !active);
+            b.classList.toggle('border-light-outline-variant', !active);
+          });
+        });
+      });
+
+      document.querySelectorAll('.cm-addon-chk').forEach(function (chk) {
+        chk.addEventListener('change', function () {
+          cmAddon = 0;
+          document.querySelectorAll('.cm-addon-chk:checked').forEach(function (c) {
+            cmAddon += Number(c.getAttribute('data-addon-price'));
+          });
+          updateCmTotal();
+        });
+      });
+
+      document.getElementById('cm-qty-inc').addEventListener('click', function () { cmQty += 1; updateCmTotal(); });
+      document.getElementById('cm-qty-dec').addEventListener('click', function () { if (cmQty > 1) { cmQty -= 1; updateCmTotal(); } });
+
+      document.getElementById('cm-add-btn').addEventListener('click', function () {
+        qty += cmQty;
+        total += (cmBase + cmAddon) * cmQty;
+        summary.textContent = '已選 ' + qty + ' 件 · NT$ ' + total;
+        modal.classList.add('hidden');
+        showToast('已加入客製化「' + cmItemName + '」');
+      });
+    })();
+  </script>
+
+
+</body></html>

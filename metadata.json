@@ -1,0 +1,6 @@
+{
+  "name": "Mimi Tsai Cafe",
+  "description": "陽光、手沖咖啡與貓咪的慢活角落 — 線上點餐、店貓值班訂位與會員集點",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
