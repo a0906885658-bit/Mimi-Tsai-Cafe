@@ -1,0 +1,26 @@
+{
+  "name": "Mimi Tsai Cafe",
+  "short_name": "Mimi Cafe",
+  "description": "陽光、手沖咖啡與貓咪的慢活角落 — 線上點餐、店貓值班訂位與會員集點",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF9EA",
+  "theme_color": "#FCE588",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
