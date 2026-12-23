@@ -1,3 +1,15 @@
+import cafeEmblemLogo from '../assets/images/cafe_emblem_logo_1796809064773.jpg';
+import cafeHeroCats from '../assets/images/cafe_hero_cats_1796809065494.jpg';
+import catBlackPortrait from '../assets/images/cat_black_portrait_1796809249904.jpg';
+import catCalicoPortrait from '../assets/images/cat_calico_portrait_1796809252796.jpg';
+import catMimiPortrait from '../assets/images/cat_mimi_portrait_1796809066007.jpg';
+import catOrangePortrait from '../assets/images/cat_orange_portrait_1796809250374.jpg';
+import catRagdollPortrait from '../assets/images/cat_ragdoll_portrait_1796809250613.jpg';
+import catTuxedoPortrait from '../assets/images/cat_tuxedo_portrait_1796809249980.jpg';
+import menuCatTreatsToys from '../assets/images/menu_cat_treats_toys_1796809251499.jpg';
+import menuDessertPlate from '../assets/images/menu_dessert_plate_1796809066929.jpg';
+import menuHotLatte from '../assets/images/menu_hot_latte_1796809065875.jpg';
+import menuIcedDrink from '../assets/images/menu_iced_drink_1796809066489.jpg';
 import { CatProfile, CouponInfo, MenuItem, OrderRecord } from '../types';
 
 export const TABLE_OPTIONS = [
@@ -10,21 +22,21 @@ export const TABLE_OPTIONS = [
 ] as const;
 
 export const BRAND_IMAGES = {
-  logo: '/src/assets/images/cafe_emblem_logo_1796809064773.jpg',
-  heroGroup: '/src/assets/images/cafe_hero_cats_1796809065494.jpg',
+  logo: cafeEmblemLogo,
+  heroGroup: cafeHeroCats,
 };
 
 const LOCAL_PHOTOS = {
-  mimi: '/src/assets/images/cat_mimi_portrait_1796809066007.jpg',
-  orange: '/src/assets/images/cat_orange_portrait_1796809250374.jpg',
-  tuxedo: '/src/assets/images/cat_tuxedo_portrait_1796809249980.jpg',
-  calico: '/src/assets/images/cat_calico_portrait_1796809252796.jpg',
-  black: '/src/assets/images/cat_black_portrait_1796809249904.jpg',
-  ragdoll: '/src/assets/images/cat_ragdoll_portrait_1796809250613.jpg',
-  hotLatte: '/src/assets/images/menu_hot_latte_1796809065875.jpg',
-  icedDrink: '/src/assets/images/menu_iced_drink_1796809066489.jpg',
-  dessertPlate: '/src/assets/images/menu_dessert_plate_1796809066929.jpg',
-  catTreats: '/src/assets/images/menu_cat_treats_toys_1796809251499.jpg',
+  mimi: catMimiPortrait,
+  orange: catOrangePortrait,
+  tuxedo: catTuxedoPortrait,
+  calico: catCalicoPortrait,
+  black: catBlackPortrait,
+  ragdoll: catRagdollPortrait,
+  hotLatte: menuHotLatte,
+  icedDrink: menuIcedDrink,
+  dessertPlate: menuDessertPlate,
+  catTreats: menuCatTreatsToys,
 };
 
 export const MENU_CATEGORIES: { id: 'hot' | 'cold' | 'dessert' | 'cats'; label: string; title: string }[] = [
