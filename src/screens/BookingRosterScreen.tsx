@@ -23,7 +23,8 @@ export const BookingRosterScreen: React.FC<BookingRosterScreenProps> = ({
   const [guests, setGuests] = useState<number>(2);
   const [selectedZone, setSelectedZone] = useState<string>(BOOKING_ZONES[0]);
 
-  const onDutyIds = ROSTER_BY_DATE[selectedDate] || ROSTER_BY_DATE['12/09'];
+  const onDutyIds =
+    ROSTER_BY_DATE[selectedDate] || ROSTER_BY_DATE[BOOKING_DATES[0].key] || [];
   const selectedDateObj =
     BOOKING_DATES.find((d) => d.key === selectedDate) || BOOKING_DATES[0];
 

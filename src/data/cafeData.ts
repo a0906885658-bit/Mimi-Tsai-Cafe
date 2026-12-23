@@ -520,17 +520,49 @@ export const CAT_PROFILES: CatProfile[] = [
   },
 ];
 
-export const ROSTER_BY_DATE: Record<string, string[]> = {
-  '12/09': ['mimi', 'orange', 'tuxedo', 'calico'],
-  '12/10': ['mimi', 'orange', 'black', 'ragdoll'],
-  '12/11': ['mimi', 'tuxedo', 'calico', 'ragdoll'],
+const WEEKDAY_LABELS = ['週日', '週一', '週二', '週三', '週四', '週五', '週六'] as const;
+
+const DUTY_WEEKDAYS_BY_CAT: Record<string, number[]> = {
+  mimi: [0, 1, 2, 3, 4, 5, 6], // 每日值班
+  orange: [0, 2, 4, 6], // 二四六日
+  tuxedo: [1, 3, 5, 6], // 一三五六
+  calico: [0, 2, 3, 5], // 二三五日
+  black: [0, 1, 4, 6], // 一四六日
+  ragdoll: [0, 3, 5, 6], // 三五六日
 };
 
-export const BOOKING_DATES = [
-  { key: '12/09', label: '今天 12/09' },
-  { key: '12/10', label: '明天 12/10' },
-  { key: '12/11', label: '週五 12/11' },
-];
+function formatDateKey(date: Date): string {
+  const mo = String(date.getMonth() + 1).padStart(2, '0');
+  const dd = String(date.getDate()).padStart(2, '0');
+  return `${mo}/${dd}`;
+}
+
+function buildBookingSchedule(baseDate = new Date()) {
+  const dates: { key: string; label: string }[] = [];
+  const roster: Record<string, string[]> = {};
+
+  for (let offset = 0; offset < 3; offset++) {
+    const d = new Date(
+      baseDate.getFullYear(),
+      baseDate.getMonth(),
+      baseDate.getDate() + offset,
+    );
+    const key = formatDateKey(d);
+    const prefix = offset === 0 ? '今天' : offset === 1 ? '明天' : WEEKDAY_LABELS[d.getDay()];
+    dates.push({ key, label: `${prefix} ${key}` });
+    roster[key] = CAT_PROFILES.filter((cat) =>
+      DUTY_WEEKDAYS_BY_CAT[cat.id]?.includes(d.getDay()),
+    ).map((cat) => cat.id);
+  }
+
+  return { dates, roster };
+}
+
+const BOOKING_SCHEDULE = buildBookingSchedule();
+
+export const ROSTER_BY_DATE: Record<string, string[]> = BOOKING_SCHEDULE.roster;
+
+export const BOOKING_DATES: { key: string; label: string }[] = BOOKING_SCHEDULE.dates;
 
 export const BOOKING_SLOTS = ['11:30', '14:00', '16:30', '18:30'];
 
